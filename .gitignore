@@ -1,0 +1,16 @@
+.env
+.DS_Store
+node_modules/
+dist/
+.impeccable/
+.claude/
+verification.tgz
+BRIEF.md
+2.txt
+prototype-mockup/
+data/
+sources/
+research/ordinances/pdf/
+transcripts/
+docs/PLAN.md
+docs/ordinances/pdf/

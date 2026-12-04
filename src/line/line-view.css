@@ -1,0 +1,221 @@
+#line-view {
+  --hairline-plate: #fff;
+  --hairline-hi: var(--ink);
+  --hairline-edge: var(--ink-2);
+  --hairline-mid: var(--control-edge);
+  --hairline-lo: var(--tint-2);
+  --hairline-stroke: 0.9;
+  position: fixed;
+  top: 110px;
+  bottom: calc(var(--inset-b) + var(--gutter));
+  left: calc(var(--inset-l) + var(--gutter));
+  right: calc(var(--inset-r) + var(--gutter));
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+#line-view[hidden] {
+  display: none;
+}
+
+.line-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  width: min(600px, 100%);
+  max-height: 100%;
+  overflow-y: auto;
+  padding: var(--s5);
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-lg);
+  pointer-events: auto;
+}
+
+.line-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.line-stage {
+  align-self: center;
+  width: min(100%, calc((100vh - 2 * var(--gutter) - 290px) * 500 / 460));
+  flex: none;
+  aspect-ratio: 500 / 460;
+  border-radius: var(--radius);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.line-stage:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.line-stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.line-stage path {
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-width: var(--hairline-stroke);
+  fill: none;
+}
+
+.line-stage {
+  --use-tint: 0%;
+  --use-colour: #fff;
+}
+
+.use-lobby {
+  --use-tint: 40%;
+  --use-colour: #7a5230;
+}
+
+.use-parking {
+  --use-tint: 30%;
+  --use-colour: #6b7280;
+}
+
+.use-residential {
+  --use-tint: 18%;
+  --use-colour: #ecdcbc;
+}
+
+.use-office {
+  --use-tint: 24%;
+  --use-colour: #5b8db8;
+}
+
+.use-hotel {
+  --use-tint: 24%;
+  --use-colour: #a2678f;
+}
+
+.line-stage .wall {
+  fill: color-mix(in srgb, var(--use-colour) calc(var(--use-tint) * 0.7), var(--hairline-plate));
+  stroke: color-mix(in srgb, var(--use-colour) calc(var(--use-tint) * 0.7), var(--hairline-plate));
+  stroke-width: 1.5;
+}
+
+.line-stage .top {
+  fill: color-mix(in srgb, var(--use-colour) var(--use-tint), var(--hairline-plate));
+  stroke: var(--hairline-edge);
+}
+
+.line-stage .use-lobby .top,
+.line-stage .use-parking .top {
+  stroke: var(--hairline-hi);
+}
+
+.line-stage .crease {
+  stroke: var(--hairline-mid);
+}
+
+.line-stage .plinth .top {
+  stroke: var(--hairline-mid);
+}
+
+.line-stage .plinth .crease {
+  stroke: var(--hairline-lo);
+}
+
+.line-stage .setback {
+  stroke: var(--hairline-edge);
+}
+
+.line-stage .slope,
+.line-stage .slope-link {
+  stroke: var(--hairline-mid);
+  stroke-dasharray: 3 4;
+  pointer-events: none;
+}
+
+.line-stage .slope-link {
+  stroke-dasharray: none;
+  opacity: 0.6;
+}
+
+.line-stage .is-picked .top {
+  stroke: var(--hairline-hi);
+  stroke-width: calc(var(--hairline-stroke) * 1.8);
+}
+
+.line-stage .is-picked .crease {
+  stroke: var(--hairline-edge);
+}
+
+.line-caption {
+  min-height: 24px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink);
+}
+
+.line-uses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s1) var(--s3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
+.line-uses li {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+}
+
+.use-swatch {
+  width: 12px;
+  height: 8px;
+  border: 1px solid var(--hairline-edge);
+  background: color-mix(in srgb, var(--use-colour) var(--use-tint), var(--hairline-plate));
+}
+
+.line-hint,
+.line-empty {
+  margin: 0;
+  font-size: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.line-empty {
+  padding: var(--s5) 0;
+  font-size: 14px;
+}
+
+body.drawing-view #camera,
+body.drawing-view #steps,
+body.drawing-view #legend {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  #line-view {
+    top: 150px;
+    left: var(--s2);
+    right: var(--s2);
+  }
+}@media (max-width: 640px) {
+  #line-view {
+    top: 150px;
+    left: var(--s2);
+    right: var(--s2);
+  }
+}

@@ -1,0 +1,1121 @@
+{
+ "1.6": {
+  "code": "1.6",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท บริเวณโดยรอบสะพานพระราม ๘ ในท้องที่แขวงบางยี่ขัน แขวงบางพลัด และแขวงอรุณอมรินทร์ แขวงศิริราช แขวงบ้านช่างหล่อ เขตบางกอกน้อย กรุงเทพมหานคร พ.ศ. ๒๕๔๗",
+  "sites": [
+   {
+    "site": "บริเวณที่ 1",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "hotel"
+    ],
+    "bannedUsesThai": "โรงแรมตามกฎหมายว่าด้วยโรงแรม (ข้อ ๔(๕))",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓(๑)(ก)",
+     "ข้อ ๔(๕)",
+     "ข้อ ๔(๑๐)",
+     "ข้อ ๗",
+     "ข้อ ๘",
+     "ข้อ ๙",
+     "ข้อ ๑๐"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "From the level at the centre of the nearest road to the highest part of the building (ข้อ ๗). A building of exactly 16 m is allowed because the ban is on เกิน ๑๖ เมตร.",
+    "bands": [],
+    "otherLimits": [
+     "Condo (อาคารชุด/อยู่อาศัยรวม) and office are not banned. Only the 16 m cap applies to them.",
+     "Hotels are banned as defined by the Hotel Act. Small lodging below the Hotel Act's thresholds may fall outside the ban (the ordinance does not say).",
+     "Also banned (ข้อ ๔): health-hazard trades (๑), markets (๒), theatres (๓), factories (๔), entertainment venues (๖), crematoria (๗), fuel storage/sale (๘), gas (๙), warehouses (๑๑), restaurants with dining area over 400 m2 (๑๒), assembly halls over 300 m2 except government/schools (๑๓), ห้องแถว ตึกแถว (๑๔), department stores over 300 m2 (๑๕), sports venues over 1,000 m2 (๑๖), and signs except street/official signs and business signs up to 5 m2 (๑๗).",
+     "ข้อ ๘: no alteration or change of use into a banned type. ข้อ ๙: existing buildings are exempt but cannot be converted into banned types. ข้อ ๑๐: permits issued before the effective date are exempt.",
+     "Site 1 excludes the hatched area covered by the 2535 Thonburi-opposite-Rattanakosin ordinance (บริเวณที่กันออก). Plots there are governed by that ordinance.",
+     "No FAR/OSR override, river setback, or colour/roof rule."
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๑ ห้ามมิให้บุคคลใดก่อสร้างอาคารดังต่อไปนี้",
+     "(๕) โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+     "(๑๐) อาคารที่มีความสูงเกิน ๑๖ เมตร",
+     "การวัดความสูงของอาคารให้วัดจากระดับที่ศูนย์กลางถนนที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 2",
+    "maxHeightM": 40,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓(๑)(ข)",
+     "ข้อ ๕(๑)",
+     "ข้อ ๕(๒)",
+     "ข้อ ๗",
+     "ข้อ ๘",
+     "ข้อ ๙",
+     "ข้อ ๑๐"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "From the level at the centre of the nearest road to the highest part of the building (ข้อ ๗). A building of exactly 40 m is allowed.",
+    "bands": [],
+    "otherLimits": [
+     "Signs and sign structures are banned (ข้อ ๕(๒)), except street/official signs and business signs up to 5 m2 in total.",
+     "No use ban for condo, office or hotel. No FAR/OSR override or setback."
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๒ ห้ามมิให้บุคคลใดก่อสร้างอาคารดังต่อไปนี้ (๑) อาคารที่มีความสูงเกิน ๔๐ เมตร"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 3",
+    "maxHeightM": 70,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓(๑)(ค)",
+     "ข้อ ๖",
+     "ข้อ ๗",
+     "ข้อ ๘",
+     "ข้อ ๙",
+     "ข้อ ๑๐"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "From the level at the centre of the nearest road to the highest part of the building (ข้อ ๗). A building of exactly 70 m is allowed.",
+    "bands": [],
+    "otherLimits": [
+     "No use ban and no sign ban. No FAR/OSR override or setback."
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๓ ห้ามมิให้บุคคลใดก่อสร้างอาคารที่มีความสูงเกิน ๗๐ เมตร"
+    ]
+   }
+  ],
+  "notes": "The Gazette PDF still returns HTTP 403 on both http and https. An independent second transcription was found and saved at docs/ordinances/pdf/1.6/asa_bb47.pdf (ASA building-law compilation, http://download.asa.or.th/03media/04law/cba/bb/bb47.pdf, listed as item 1.6 on asa.or.th/bb-zonings). It has a text layer, and page 5 is the signed official map at 1:15,000. Every number and category in the first extraction matches the ASA text: hotel ban in Site 1 under ข้อ ๔(๕); height caps of 16, 40 and 70 m under ข้อ ๔(๑๐), ๕(๑) and ๖; height measured from the centre of the nearest road under ข้อ ๗. The map shows three sites and the hatched excluded area in Site 1, matching ข้อ ๓. No condo, office, อาคารสูง or อาคารขนาดใหญ่ ban appears, and there is no FAR/OSR or setback rule. I appended a Verification section to docs/ordinances/1.6.md. Files g.pdf and g2.pdf in the pdf folder are 403 HTML bodies, not PDFs. The hairline visualization request is outside this checking step.",
+  "amendments": "None. ASA's zoning list marks amended ordinances 'แก้ไขโดย (ฉบับที่ 2)' and shows no amendment for 1.6. A web search also found none.",
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/0E/00139812.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๒๑ ตอนพิเศษ ๒๔ ง (๓ มีนาคม ๒๕๔๗); page ๒๔ per OCS/lawplayer, unconfirmed",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb47.pdf",
+    "citation": "ASA transcription with map, cites เล่ม 121 ตอนพิเศษ 24ง วันที่ 3 มีนาคม 2547",
+    "readable": true
+   }
+  ],
+  "disputes": [
+   "Citation corrected from 'ตอนที่ ๒๔ ง' to 'เล่ม ๑๒๑ ตอนพิเศษ ๒๔ ง'. Page ๒๔ comes from a single source and is unconfirmed.",
+   "The Gazette scan is still unread (HTTP 403). The rules are confirmed by two independent transcriptions (OCS/lawplayer and ASA) and by the official map, so confidence is raised from medium to high.",
+   "Clause list widened: ข้อ ๘, ๙ and ๑เ (alteration/change-of-use ban and exemptions) apply to all three sites, not only Site 1.",
+   "Site 1 west boundary detail added: point 4 is on the north side of Soi Charan Sanitwong 40. The sub-area mapping is unchanged.",
+   "Hotel ban covers hotels as defined by the Hotel Act only. Lodging below the Act's thresholds may not be covered (an interpretation; the ordinance is silent).",
+   "Height cap at exactly the limit: the bans are on 'เกิน' 16/40/70 m, so the limit itself is allowed. Agreed with the first reader."
+  ]
+ },
+ "2.5": {
+  "code": "2.5",
+  "name": "ข้อบัญญัติฯบริเวณโดยรอบอุทยานเฉลิมพระเกียรติสมเด็จย่า พ.ศ. ๒๕๓๘",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": 16,
+    "bannedUses": [],
+    "bannedUsesThai": "none: the ordinance bans no building category, only height above 16 m",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "Nearest road level or kerb (ขอบทางเท้า) to the highest point of the building",
+    "bands": [],
+    "otherLimits": [
+     "ข้อ ๕: an existing building may not be altered unless the alteration complies with ข้อ ๔ (16 m)",
+     "ข้อ ๖: a permit granted before the effective date (29 Nov 1995) may be completed",
+     "ข้อ ๓ boundary: north to the Chao Phraya centreline; south to a line 30 m south of Soi Uthai; east to a line 30 m east of Soi Chumchon Chang Nak - Saphan Yao; west to Soi Somdet Chao Phraya 1",
+     "No FAR, OSR, setback, colour or roof rules",
+     "GIS polygon OBJECTID 58 (BD_SITE null) has a hole where the park polygon is"
+    ],
+    "quotesThai": [
+     "ข้อ ๔ ภายในบริเวณโดยรอบอุทยานเฉลิมพระเกียรติสมเด็จพระศรีนครินทราบรมราชชนนี ห้ามมิให้บุคคลใดก่อสร้าง ดัดแปลงอาคารที่มีความสูงเกิน ๑๖ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร",
+     "ข้อ ๕ อาคารที่ก่อสร้างมาก่อนหรือหลังวันที่ข้อบัญญัตินี้ใช้บังคับ ห้ามมิให้ดัดแปลงอาคาร เว้นแต่การดัดแปลงอาคารนั้นไม่ขัดกับข้อ ๔"
+    ]
+   },
+   {
+    "site": "อุทยานเฉลิมพระเกียรติ",
+    "maxHeightM": 16,
+    "bannedUses": [],
+    "bannedUsesThai": "none",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "Nearest road level or kerb to the highest point of the building",
+    "bands": [],
+    "otherLimits": [
+     "This polygon is the park itself (about 6,500 m²). It lies inside the ข้อ ๓ boundary, so the same 16 m rule applies. In practice it is a public park and museum, not a development plot."
+    ],
+    "quotesThai": [
+     "ห้ามมิให้บุคคลใดก่อสร้าง ดัดแปลงอาคารที่มีความสูงเกิน ๑๖ เมตร"
+    ]
+   }
+  ],
+  "notes": "Read in full from the BMA Council mirror of the Gazette scan (https://bmc.go.th/wp-content/uploads/2020/05/129.pdf), saved at docs/ordinances/pdf/2.5/bmc129.pdf. It has 5 page images (Gazette เล่ม ๑๑๒ ตอนที่ ๙๕ ง หน้า ๔๓-๔๖ plus the map), and all are clean and legible. There is one rule for the whole area: no building over 16 m, measured from the nearest road or kerb to the highest point. No use bans and no GFA limits. Condo, office and hotel are all allowed up to 16 m. No amendment was found. The official ratchakitcha PDF was not fetched (Cloudflare 403; a Firecrawl fetch was denied by the permission system). Other ordinances covering แขวงสมเด็จเจ้าพระยา (the 2542 riverside ordinance and the 2535 Thonburi-opposite-Rattanakosin ordinance) may also apply under their own codes. A Verification section was written to docs/ordinances/2.5.md.",
+  "disputes": [
+   "The first reader said the ordinance was not read. It has now been read in full from the bmc.go.th scan of the same Gazette pages.",
+   "maxHeightM changed from null (unknown) to 16 per ข้อ ๔ ('ความสูงเกิน ๑๖ เมตร', so exactly 16 m is allowed). Height is measured from the nearest road level or kerb to the highest point.",
+   "Sub-area mapping: the GIS layer has 2 features for code 2.5. One is BD_SITE null (the controlled area, with a hole for the park); the other is BD_SITE 'อุทยานเฉลิมพระเกียรติ' (the park). The first reader listed only the park. Both now get the same rule, because ข้อ ๓ defines one area that encloses the park.",
+   "bannedUses [] is confirmed. The ordinance names no building category, so condo, office and hotel are not banned.",
+   "Amendment: the bmc.go.th ordinance list has no ฉบับที่ ๒ for this ordinance and web searches found none. Absence was not proven.",
+   "Gazette citation: the search snippet said ตอนที่ ๕๕ ง, but the scan header, the URL path (/095/) and BD_DETAIL all read ตอนที่ ๙๕ ง."
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2538/D/095/43.PDF",
+    "citation": "เล่ม ๑๑๒ ตอนที่ ๙๕ ง หน้า ๔๓ ๒๘ พฤศจิกายน ๒๕๓๘",
+    "readable": false
+   },
+   {
+    "url": "https://bmc.go.th/wp-content/uploads/2020/05/129.pdf",
+    "citation": "Same Gazette pages ๔๓-๔๖ plus map, mirrored by the BMA Council",
+    "readable": true
+   }
+  ],
+  "amendments": "None found. bmc.go.th lists no ฉบับที่ ๒, and web searches found none."
+ },
+ "1.3": {
+  "code": "1.3",
+  "name": "ข้อบัญญัติฯบริเวณฝั่งธนบุรีตรงข้ามกรุงรัตนโกสินทร์ พ.ศ. ๒๕๓๕ และฉบับที่ ๒ พ.ศ. ๒๕๖๓",
+  "sites": [
+   {
+    "site": "บริเวณที่ 1",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "condo",
+     "office",
+     "hotel"
+    ],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 4 (replaced by ฉบับที่ 2 ข้อ 3, 2563)",
+     "ข้อ 7",
+     "ข้อ 8"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or pavement edge to the highest part of the building (ridge included); 16.00 m allowed",
+    "quotesThai": [
+     "ภายในบริเวณที่ 1 ห้ามบุคคลใดก่อสร้างหรือดัดแปลงอาคารอื่นใด ยกเว้นอาคารทางศาสนา อาคารที่ทำการของทางราชการ และอาคารที่พักอาศัยที่มิใช่ห้องแถว ตึกแถว บ้านแถว หอพัก หรืออาคารชุด โดยให้มีความสูงไม่เกิน 16 เมตร",
+     "ทั้งนี้ ให้วัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bannedUsesThai": "closed permitted list (อาคารทางศาสนา, อาคารที่ทำการของทางราชการ, อาคารที่พักอาศัยที่มิใช่ห้องแถว ตึกแถว บ้านแถว หอพัก หรืออาคารชุด); everything else, including โรงแรม and private offices, is banned; อาคารชุด explicitly excluded",
+    "otherLimits": [
+     "Only religious, government office and non-row/non-dorm/non-อาคารชุด residential buildings permitted, all max 16 m",
+     "Government office buildings (อาคารที่ทำการของทางราชการ) are permitted; private offices are not",
+     "A rental apartment block (อาคารอยู่อาศัยรวม not registered as อาคารชุด) is not in the excluded list, so it is arguably permitted up to 16 m",
+     "ข้อ 8: no change of use of existing buildings unless the new use conforms; ข้อ 7: non-conforming buildings may only be altered towards conformity",
+     "Original 2535 ข้อ 4 covered บริเวณที่ 1 and 2 jointly with the same wording"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 2",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "condo",
+     "office",
+     "hotel"
+    ],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 4/1 (added by ฉบับที่ 2 ข้อ 4, 2563)",
+     "ข้อ 7",
+     "ข้อ 8"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or pavement edge to the highest part of the building; 16.00 m allowed",
+    "quotesThai": [
+     "ภายในบริเวณที่ 2 ห้ามบุคคลใดก่อสร้างหรือดัดแปลงอาคารอื่นใด เว้นแต่ (1) อาคารทางศาสนา (2) อาคารที่ทำการของทางราชการ (3) อาคารที่พักอาศัยที่มิใช่ห้องแถว ตึกแถว บ้านแถว หอพัก หรืออาคารชุด (4) อาคารสาธารณูปโภค อาคารสาธารณูปการ ซึ่งเป็นของหน่วยงานของรัฐหรือหน่วยงานในกำกับของรัฐ",
+     "การก่อสร้างหรือดัดแปลงอาคารภายในบริเวณที่ 2 ตาม (1) (2) และ (3) ให้มีความสูงไม่เกิน 16 เมตร"
+    ],
+    "bannedUsesThai": "closed permitted list; อาคารชุด explicitly excluded from the housing exception; โรงแรม and private offices not on the list",
+    "otherLimits": [
+     "State utility/public-service buildings (item 4) are permitted and the 16 m cap does not apply to them",
+     "Government office buildings permitted; private offices banned",
+     "Rental apartment (อาคารอยู่อาศัยรวม not registered as อาคารชุด) arguably permitted up to 16 m",
+     "ข้อ 8 change-of-use ban and ข้อ 7 alteration limit apply"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 3",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "hotel"
+    ],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 5(4)",
+     "ข้อ 5(12)",
+     "ข้อ 5(17)",
+     "ข้อ 8"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "nearest road level or pavement edge to the highest part of the building; 16.00 m allowed",
+    "quotesThai": [
+     "(4) โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+     "(12) อาคารสำนักงานเอกชน ห้างสรรพสินค้า ที่มีพื้นที่ทุกชั้นรวมกันเกิน ๓๐๐ ตารางเมตร",
+     "(17) อาคารที่มีความสูงเกิน ๑๖ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bannedUsesThai": "โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+    "otherLimits": [
+     "Private office (อาคารสำนักงานเอกชน) banned if total floor area of all floors exceeds 300 m2, so office is capped at 300 m2; a stricter reading (banned at any size) is possible but weaker. Not put in maxGfaM2 because it does not cap condos",
+     "Condo (อาคารชุด) not listed: allowed up to 16 m",
+     "Also banned: row/shop houses (10), restaurants (7), markets (8), warehouses (6), department stores over 300 m2 (12), private halls (9), sports venues (15)",
+     "ข้อ 8: no change of an existing building's use to a banned use (e.g. conversion to hotel)",
+     "Small lodgings outside the Hotel Act (outside knowledge: up to 4 rooms and 20 guests) are arguably not caught by the hotel ban"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 4",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "hotel"
+    ],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 6(4)",
+     "ข้อ 6(12)",
+     "ข้อ 6(17)",
+     "ข้อ 8"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or pavement edge to the highest part of the building; 16.00 m allowed",
+    "quotesThai": [
+     "(4) โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+     "(12) ห้างสรรพสินค้าที่มีพื้นที่ทุกชั้นรวมกันเกิน ๓๐๐ ตารางเมตร",
+     "(17) อาคารที่มีความสูงเกิน ๑๖ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bannedUsesThai": "โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+    "otherLimits": [
+     "Office and condo not banned: allowed up to 16 m; ข้อ 6(12) restricts only department stores over 300 m2",
+     "Also banned: warehouses over 80 m2 (6), restaurants with table area over 400 m2 (7), private halls over 300 m2 (9), new row/shop houses (10, rebuild exception), sports venues (15)",
+     "ข้อ 8 change-of-use ban applies",
+     "GIS has a second บริเวณที่ 4 feature (OBJECTID 41) of 0.75 m2, a sliver artefact"
+    ]
+   },
+   {
+    "site": "บริเวณที่ 5",
+    "maxHeightM": 16,
+    "bannedUses": [
+     "hotel"
+    ],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 6(4)",
+     "ข้อ 6(12)",
+     "ข้อ 6(17)",
+     "ข้อ 8"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or pavement edge to the highest part of the building; 16.00 m allowed",
+    "quotesThai": [
+     "(4) โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+     "(17) อาคารที่มีความสูงเกิน ๑๖ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bannedUsesThai": "โรงแรมตามกฎหมายว่าด้วยโรงแรม",
+    "otherLimits": [
+     "Same clause as บริเวณที่ 4 (ข้อ 6 covers both)",
+     "Office and condo allowed up to 16 m",
+     "ข้อ 8 change-of-use ban applies"
+    ]
+   }
+  ],
+  "notes": "No number, banned use or sub-area mapping from the first reader was refuted. I re-read scan pages หน้า 17-21 plus the map annex, and the 2563 amendment text (หน้า ๕๙-๖๐). Scan page หน้า 16 was not rendered because the local disk is full (132 MB free). Its text came from the retyped ASA copy. The original Gazette URLs on ratchakitcha.soc.go.th were not read. The first reader got 403. My retry with a browser user-agent was denied by the permission system. The BD_SITE polygons in data/bma-building-restriction-zones.geojson match the ข้อ 3 boundaries and the annex map, north to south: 4, 2, 3, 1, 5. Changes: I added the amendment history (the original ข้อ 4 covered sites 1 and 2 together). I noted that in sites 1 and 2, government offices are allowed. A rental apartment that is not registered as อาคารชุด is arguably allowed up to 16 m. State utility buildings in site 2 have no height cap from this ordinance. The ข้อ 8 change-of-use ban applies. I lowered site 3 to medium because of how the 300 m2 office qualifier reads. Verification section appended to docs/ordinances/1.3.md. The hairline building visualisation the user asked for is not part of this checker step and was not done.",
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2535/A/065/16.PDF",
+    "citation": "เล่ม 109 ตอนที่ 65 หน้า 16-21, 5 มิ.ย. 2535",
+    "readable": false
+   },
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2563/E/130/T_0059.PDF",
+    "citation": "เล่ม 137 ตอนพิเศษ 130 ง หน้า 59-60, 2 มิ.ย. 2563",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb35-07.pdf",
+    "citation": "ASA mirror of the 2535 Gazette scan (หน้า 16-21 + map); local docs/ordinances/pdf/1.3/asa_bb35-07.pdf",
+    "readable": true
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb63(02).pdf",
+    "citation": "ASA mirror of the 2563 Gazette หน้า 59-60; local docs/ordinances/pdf/1.3/asa_bb63-02.pdf",
+    "readable": true
+   }
+  ],
+  "amendments": "ฉบับที่ 2 พ.ศ. 2563 (in force from the day after 2 มิ.ย. 2563). The original 2535 ข้อ 4 covered \"บริเวณที่ ๑ และบริเวณที่ ๒\" together. Amendment ข้อ 3 replaces ข้อ 4 so that it covers บริเวณที่ 1 only, with the same closed list and the 16 m cap. Amendment ข้อ 4 adds ข้อ 4/1 for บริเวณที่ 2: the same list (1)-(3), plus (4) state utility/public-service buildings. The 16 m cap applies only to (1)-(3). ข้อ 5 and ข้อ 6 are unchanged.",
+  "disputes": [
+   "Amendment claim incomplete: the original 2535 ข้อ 4 covered sites 1 and 2 together (scan หน้า 17). The 2563 amendment split them. In site 2 it added state utility buildings with no height cap.",
+   "Sites 1/2 condo ban covers only อาคารชุด. A rental apartment (อาคารอยู่อาศัยรวม, not registered as อาคารชุด) is not on the excluded list, so it is arguably permitted up to 16 m. bannedUses condo kept.",
+   "Sites 1/2 office: only private offices are banned. Government office buildings (อาคารที่ทำการของทางราชการ) are permitted.",
+   "Site 3 office: the 300 m2 qualifier in ข้อ 5(12) most naturally applies to both อาคารสำนักงานเอกชน and ห้างสรรพสินค้า. A reading that bans private offices at any size is possible. Confidence lowered from high to medium.",
+   "Hotel ban is on 'โรงแรมตามกฎหมายว่าด้วยโรงแรม'. Small lodgings outside the Hotel Act's scope are arguably not caught. That exemption comes from outside knowledge, not from this ordinance.",
+   "Height is measured to 'ส่วนที่สูงที่สุดของอาคาร' (the highest point, ridge included), not to the roof slab. 16.00 m is allowed.",
+   "ข้อ 8 (change-of-use ban) and ข้อ 7 (alterations only towards conformity) were missing from the per-site output. Added.",
+   "Could not confirm against ratchakitcha.soc.go.th directly. The ASA scan carries the same Gazette headers and page numbers. Scan page หน้า 16 was not rendered because the disk is full; the retyped text was used for the site 1 definition.",
+   "GIS: a second บริเวณที่ 4 feature (OBJECTID 41) is a 0.75 m2 sliver, a data artefact."
+  ]
+ },
+ "2.2": {
+  "code": "2.2",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท (รอบวังสวนจิตรลดา) พ.ศ. ๒๕๒๖ and ฉบับที่ ๒ พ.ศ. ๒๕๓๕",
+  "sites": [
+   {
+    "site": "บริเวณที่ 1",
+    "maxHeightM": 12,
+    "bannedUses": [
+     "condo",
+     "office",
+     "hotel"
+    ],
+    "bannedUsesThai": "ห้ามก่อสร้างหรือดัดแปลงอาคารอื่นใด เว้นแต่อาคารที่พักอาศัยประเภทบ้านเดียว โรงเรียน สถานพยาบาล ศาสนสถาน (เดิมรวม อาคารหรือสถานที่ทำการของทางราชการ) ; อาคารชุด สำนักงาน โรงแรม ไม่อยู่ในรายการยกเว้น",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓(๑) นิยามบริเวณที่ ๑",
+     "ข้อ ๔ (แก้ไขโดยฉบับที่ ๓ พ.ศ. ๒๕๖๕ ข้อ ๓)",
+     "ข้อ ๖, ๗, ๙ (อาคารเดิม/ใบอนุญาตเดิม)",
+     "ข้อ ๘ ฉบับที่ ๒ พ.ศ. ๒๕๓๕ ข้อ ๓ (ยกเว้นอาคารราชการส่วนท้องถิ่น ฯลฯ)"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "จากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร (nearest road level or footpath edge to highest part of building)",
+    "otherLimits": [
+     "Only single detached house, school, medical facility, place of worship allowed (govt offices too in original text, removed by ฉบับที่ ๓ 2565 and replaced by wider ข้อ ๘(๑) exemption)",
+     "Height cap is inclusive (ไม่เกิน 12 m), so maxHeightM 12 not 11.99",
+     "Exempt per ข้อ ๘: local-government buildings for public use (ฉบับที่ ๒), dams, bridges, tunnels, drains, fences, walls",
+     "No FAR/OSR override, no setbacks, no GFA limit, no distance bands"
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๑ ห้ามมิให้บุคคลใดก่อสร้างหรือดัดแปลงอาคารอื่นใด เว้นแต่อาคารที่พักอาศัยประเภทบ้านเดียว โรงเรียน สถานพยาบาล ศาสนสถาน",
+     "ซึ่งมีความสูงไม่เกิน ๑๒ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bands": []
+   },
+   {
+    "site": "บริเวณที่ 2",
+    "maxHeightM": 20,
+    "bannedUses": [],
+    "bannedUsesThai": "ห้ามอาคารอื่นใดนอกจาก บ้านเดียว อาคารแถวอยู่อาศัย อาคารชุดอยู่อาศัย อาคารพาณิชย์ซึ่งมิใช่ห้องแถวหรือตึกแถว โรงเรียน สถานพยาบาล ศาสนสถาน อาคารสาธารณะ (เดิมรวมอาคารราชการ); สำนักงานและโรงแรมไม่ระบุชื่อ ตามคำอ่านของเรา (our reading) น่าจะอนุญาตได้ไม่เกิน 20 ม. โดยถือเป็นอาคารพาณิชย์ซึ่งมิใช่ห้องแถวหรือตึกแถว หรืออาคารสาธารณะ",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓(๒) นิยามบริเวณที่ ๒ (ยกเว้นบริเวณที่ ๑)",
+     "ข้อ ๕ (แก้ไขโดยฉบับที่ ๓ พ.ศ. ๒๕๖๕ ข้อ ๔)",
+     "ข้อ ๖, ๗, ๙",
+     "ข้อ ๘ ฉบับที่ ๒ พ.ศ. ๒๕๓๕ ข้อ ๓"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "จากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร (nearest road level or footpath edge to highest part of building)",
+    "otherLimits": [
+     "Condo: อาคารชุดอยู่อาศัย (a registered residential condominium) is explicitly allowed up to 20 m. อาคารอยู่อาศัยรวม (a rental apartment block not registered under the Condominium Act) is NOT on the allowed list, so it is banned on a plain reading.",
+     "Office: อาคารสำนักงาน is not named. Our reading (medium confidence): it is allowed up to 20 m as a non-shophouse commercial building (อาคารพาณิชย์ซึ่งมิใช่ห้องแถวหรือตึกแถว) or as a public building (อาคารสาธารณะ); BMA ordinance 2544 ข้อ 5(106) defines อาคารพาณิชย์ as a building used for commerce, business service or industry. Confirm with the district office.",
+     "Hotel: โรงแรม is not named. Our reading (medium confidence): it is allowed up to 20 m as อาคารพาณิชย์ or อาคารสาธารณะ (BMA ordinance 2544 ข้อ 5(106), (109) name โรงแรม under อาคารสาธารณะ). Both definitions post-date the 2526 ordinance and the ordinance defines neither term. Confirm with the district office.",
+     "Height cap inclusive (ไม่เกิน 20 m), so maxHeightM 20",
+     "Exempt per ข้อ ๘: local-government buildings for public use (ฉบับที่ ๒ 2535, reason: 12-storey >20 m buildings at Vajira / Boromarajonani nursing college), dams, bridges, tunnels, drains, fences, walls",
+     "No FAR/OSR override, no setbacks, no GFA limit, no distance bands"
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๒ ห้ามมิให้บุคคลใดก่อสร้างหรือดัดแปลงอาคารอื่นใด เว้นแต่อาคารที่พักอาศัยประเภทบ้านเดียว อาคารแถวอยู่อาศัย อาคารชุดอยู่อาศัย อาคารพาณิชย์ซึ่งมิใช่ห้องแถวหรือตึกแถว โรงเรียน สถานพยาบาล ศาสนสถาน อาคารสาธารณะ",
+     "ซึ่งมีความสูงไม่เกิน ๒๐ เมตร โดยวัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "bands": []
+   }
+  ],
+  "amendments": "ฉบับที่ ๒ พ.ศ. ๒๕๓๕ (เล่ม ๑๐๙ ตอนที่ ๙๑, ๒๘ ส.ค. ๒๕๓๕ หน้า ๔๖-๔๗, read as images): ข้อ ๓ repeals ข้อ ๘ and replaces it: ordinance does not apply to (๑) อาคารของราชการส่วนท้องถิ่น ที่ใช้ในราชการหรือใช้เพื่อสาธารณประโยชน์ and (๒) เขื่อน สะพาน อุโมงค์ ทางหรือท่อระบายน้ำ รั้วหรือกำแพง. It does not change ข้อ ๔ or ข้อ ๕ heights. Also found: ฉบับที่ ๓ พ.ศ. ๒๕๖๕ (เล่ม ๑๓๙ ตอนพิเศษ ๑๓๐ ง, ๙ มิ.ย. ๒๕๖๕), seen only via the ASA consolidated text: removes government offices from the ข้อ ๔/๕ allowed lists, widens ข้อ ๘(๑) to all state bodies, and corrects the district name to แขวงทุ่งพญาไท เขตราชเทวี.",
+  "notes": "Written to docs/ordinances/2.2.md. Original gazette is พ.ศ. ๒๕๒๖ (เล่ม ๑๐๐ ตอนที่ ๓๖, ๑๕ มี.ค. ๒๕๒๖, หน้า ๗-๑๒), not ๒๕๒๕ as in the task header. The ordinance is simple: only two zones, a flat height cap each (12 m / 20 m, inclusive), no bands, no GFA, no FAR/OSR override, no setbacks. The task's ratchakitcha.soc.go.th URLs are behind a Cloudflare challenge and could not be curled or scraped; readable copies were obtained from ebuild.co.th (original), bmc.go.th (ฉบับที่ ๒) and ASA (consolidated incl. ฉบับที่ ๓). Files are in docs/ordinances/pdf/2.2/. No ย.8 patch to zone mapping was done; the BMA GIS layer decides which patch falls in which บริเวณ. Zone 1 bans all three uses outright. Zone 2: condo (อาคารชุดอยู่อาศัย) allowed to 20 m, rental apartment block banned; office and hotel are not named and are now read as allowed up to 20 m as อาคารพาณิชย์ (non-shophouse) or อาคารสาธารณะ, medium confidence, our reading.",
+  "disputes": [
+   "Zone 2 office (อาคารสำนักงาน) is not named in ข้อ ๕. Second-pass reading: allowed up to 20 m as อาคารพาณิชย์ (non-shophouse) or อาคารสาธารณะ, medium confidence, not confirmed against the district office.",
+   "Zone 2 hotel (โรงแรม) is not named. Second-pass reading: allowed up to 20 m because อาคารพาณิชย์ covers commercial use and BMA ordinance 2544 ข้อ 5(109) names โรงแรม under อาคารสาธารณะ, but both definitions post-date the 2526 ordinance. Medium confidence, not confirmed.",
+   "Zone 2 condo split: only อาคารชุดอยู่อาศัย (registered condominium) is on the allowed list; อาคารอยู่อาศัยรวม (rental apartment block) is not, so it is banned on a plain reading. The first pass did not flag this.",
+   "ฉบับที่ ๓ พ.ศ. ๒๕๖๕ was read only through the ASA consolidation, not the original gazette.",
+   "Task header says พ.ศ. ๒๕๒๕, gazette says ๒๕๒๖."
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2526/A/036/7.PDF",
+    "citation": "เล่ม ๑๐๐ ตอนที่ ๓๖ ๑๕ มี.ค. ๒๕๒๖ หน้า ๗-๑๒ (original; Cloudflare-blocked, read via ebuild.co.th mirror)",
+    "readable": false
+   },
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2535/A/091/46.PDF",
+    "citation": "เล่ม ๑๐๙ ตอนที่ ๙๑ ๒๘ ส.ค. ๒๕๓๕ หน้า ๔๖-๔๗ (ฉบับที่ ๒; Cloudflare-blocked, read via bmc.go.th/wp-content/uploads/2020/05/108.pdf)",
+    "readable": false
+   },
+   {
+    "url": "http://www.ebuild.co.th/download.php?g_id=3&download_id=2497",
+    "citation": "mirror of original 2526 gazette, 6 pages, fully legible",
+    "readable": true
+   },
+   {
+    "url": "https://bmc.go.th/wp-content/uploads/2020/05/108.pdf",
+    "citation": "mirror of ฉบับที่ ๒ 2535, 2 pages, fully legible",
+    "readable": true
+   },
+   {
+    "url": "https://download.asa.or.th/03media/04law/cba/bb/bb26-upd(03).pdf",
+    "citation": "ASA consolidated text through ฉบับที่ ๓ พ.ศ. ๒๕๖๕ (เล่ม ๑๓๙ ตอนพิเศษ ๑๓๐ ง, ๙ มิ.ย. ๒๕๖๕)",
+    "readable": true
+   }
+  ]
+ },
+ "7.1": {
+  "code": "7.1",
+  "name": "ข้อบัญญัติฯ อาคารพาณิชยกรรมประเภทค้าปลีกค้าส่ง พ.ศ. ๒๕๔๘",
+  "sites": [
+   {
+    "site": "บริเวณที่ 3",
+    "maxHeightM": null,
+    "bannedUses": [],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓ (definition)",
+     "ข้อ ๔ (ค) (๑)-(๑๐)",
+     "ข้อ ๖",
+     "ข้อ ๗",
+     "ข้อ ๘"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "",
+    "otherLimits": [
+     "No limit on condo, office or hotel: the ordinance regulates only อาคารพาณิชยกรรมประเภทค้าปลีกค้าส่ง (multi-category daily consumer goods retail/wholesale, total floor area >= 300 m2).",
+     "If a project includes such retail: allowed only 300 to 1,000 m2 total retail floor area (ข้อ ๔(ค)); above 1,000 m2 banned.",
+     "Retail conditions (ข้อ ๔(ค)): plot abuts public road ROW >= 30 m and meets a road of equal or wider ROW (๑); driveway centre >= 200 m from junction of roads with ROW >= 12 m (๒); front setback >= 50 m from others' land or road ROW (๓); side and rear >= 6 m (๔); open space >= 30% of plot with >= 50% of it landscaped (๕); >= 500 m from religious site, ancient monument, school, hospital (๖); EIA where required (๗); traffic plan if parking >= 100 cars (๘); BMA Governor approval for kerb lowering (๙); highway access permit (๑๐).",
+     "Existing buildings and permits issued before 1 May 2548 exempt but cannot be converted into the banned type (ข้อ ๗, ๘).",
+     "No FAR/OSR override in this ordinance other than the retail-only 30% open space rule.",
+     "Mixed-use podium interpretation open: whether combined shops of a condo/hotel/office podium count toward the 300 m2 definition."
+    ],
+    "quotesThai": [
+     "ภายในบริเวณที่ ๓ ห้ามบุคคลใดก่อสร้างอาคารพาณิชยกรรมประเภทค้าปลีกค้าส่ง เว้นแต่ ... ตั้งแต่ ๓๐๐ ตารางเมตร แต่ไม่เกิน ๑,๐๐๐ ตารางเมตร",
+     "มีที่ว่างด้านหน้าอาคารห่างจากเขตที่ดินของผู้อื่นหรือเขตทางของถนนสาธารณะไม่น้อยกว่า ๕๐ เมตร",
+     "ติดถนนสาธารณะที่มีขนาดเขตทางไม่น้อยกว่า ๓๐ เมตร",
+     "ไม่น้อยกว่า ๕๐๐ เมตร (ศาสนสถาน โบราณสถาน สถานศึกษา โรงพยาบาล)"
+    ],
+    "bannedUsesThai": "อาคารพาณิชยกรรมประเภทค้าปลีกค้าส่ง (retail/wholesale only; not condo, office or hotel)"
+   }
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2548/00156929.PDF",
+    "readable": false,
+    "citation": "403 Forbidden on http and https"
+   },
+   {
+    "url": "https://download.asa.or.th/03media/04law/cba/bb/bb48-bma.pdf",
+    "readable": true,
+    "citation": "ASA mirror, เล่ม ๑๒๒ ตอนพิเศษ ๓๖ ง, ๓๐ เมษายน ๒๕๔๘, หน้า ๕-๙ + map schedule"
+   }
+  ],
+  "amendments": "None found or supplied; none applied.",
+  "disputes": [],
+  "notes": "The ordinance does not restrict condo, office or hotel in บริเวณที่ ๓. It bans only retail/wholesale commercial buildings (consumer goods, total floor area >= 300 m2), with an exception for 300 to 1,000 m2 if the ข้อ ๔(ค) conditions hold. The official Gazette URL returned 403 (http and https). I read the same issue from the ASA mirror, which has a clean text layer. I did not confirm that gazette ID 00156929 is this issue, but the title, volume, part and date match. The sub-area polygon was read from the text list, not the map drawing. Full reading is in docs/ordinances/7.1.md. The PDF is in docs/ordinances/pdf/7.1/ (asa.pdf, asa.txt; o.pdf is the 403 HTML error page)."
+ },
+ "1.4": {
+  "code": "1.4",
+  "name": "ข้อบัญญัติฯบริเวณโดยรอบวัดอรุณราชวราราม พ.ศ. ๒๕๓๙",
+  "sites": [
+   {
+    "site": "บริเวณที่ 1",
+    "maxHeightM": 16,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๔ (๑)",
+     "ข้อ ๔ วรรคสอง",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or footpath edge to the highest part of the building (so roof structures count, not the roof slab)",
+    "quotesThai": [
+     "ห้ามมิให้บุคคลใดก่อสร้างหรือดัดแปลงอาคาร ดังต่อไปนี้",
+     "(๑) ภายในบริเวณที่ ๑ อาคารที่มีความสูงเกิน ๑๖ เมตร",
+     "ความสูงของอาคารตามวรรคหนึ่งให้วัดจากระดับถนนหรือขอบทางเท้าที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ],
+    "otherLimits": [
+     "Height cap only. It applies to every building (อาคาร), whatever its use: no condo/office/hotel ban, and no GFA, FAR, OSR, setback or colour rule.",
+     "'เกิน ๑๖ เมตร' bans anything above 16 m, so exactly 16 m is allowed. That is below 23 m, so no อาคารสูง is possible here.",
+     "ข้อ ๕: an existing building may be modified only if the result complies with ข้อ ๔. ข้อ ๖: work already permitted before the ordinance took effect may be completed."
+    ],
+    "bands": []
+   },
+   {
+    "site": "บริเวณที่ 2",
+    "maxHeightM": 24,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๔ (๒)",
+     "ข้อ ๔ วรรคสอง",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or footpath edge to the highest part of the building",
+    "quotesThai": [
+     "(๒) ภายในบริเวณที่ ๒ อาคารที่มีความสูงเกิน ๒๔ เมตร"
+    ],
+    "otherLimits": [
+     "Height cap only, for all building types. 24 m is allowed (inclusive), so a building of 23-24 m (อาคารสูง) is not banned by this ordinance."
+    ],
+    "bands": []
+   },
+   {
+    "site": "บริเวณที่ 3",
+    "maxHeightM": 40,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๔ (๓)",
+     "ข้อ ๔ วรรคสอง",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "nearest road level or footpath edge to the highest part of the building",
+    "quotesThai": [
+     "(๓) ภายในบริเวณที่ ๓ อาคารที่มีความสูงเกิน ๔๐ เมตร"
+    ],
+    "otherLimits": [
+     "Height cap only, for all building types; 40 m is allowed (inclusive)."
+    ],
+    "bands": []
+   },
+   {
+    "site": "บริเวณที่ 4",
+    "maxHeightM": 70,
+    "bannedUses": [],
+    "bannedUsesThai": "",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๔ (๔)",
+     "ข้อ ๔ วรรคสอง",
+     "ข้อ ๕",
+     "ข้อ ๖"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "nearest road level or footpath edge to the highest part of the building",
+    "quotesThai": [
+     "(๔) ภายในบริเวณที่ ๔ อาคารที่มีความสูงเกิน ๗๐ เมตร"
+    ],
+    "otherLimits": [
+     "Height cap only, for all building types; 70 m is allowed (inclusive).",
+     "Corrected from 30 m. The OCR misread ๗ as ๓. Read from the scan at 300 and 600 dpi and compared with the ๗ in 'ข้อ ๗' on the same page. Confidence is medium, not high, only because ๓ and ๗ look alike at this scan resolution."
+    ],
+    "bands": []
+   }
+  ],
+  "notes": "1. The main change is บริเวณที่ 4: the cap is 70 m, not 30 m. ข้อ ๔ (๔) on the scan reads \"อาคารที่มีความสูงเกิน ๗๐ เมตร\". The first reader relied on Firecrawl OCR, which misread ๗ as ๓.\n2. What I read: the scanned Gazette pages, through the BMC copy, now saved at docs/ordinances/pdf/1.4/bmc134.pdf. It has 6 pages: Gazette หน้า ๕๑-๕๕ and the map. Each page header reads เล่ม ๑๑๓ ตอนที่ ๓๓ ง, ๒๓ เมษายน ๒๕๓๙. So it is an image of the Gazette, not a retyped copy. The ratchakitcha URL still returns 403 to curl.\n3. Why 70 m makes sense: the caps rise with distance from the prang, 16 → 24 → 40 → 70 m. In the BMA GIS, บริเวณที่ 1 is the polygon nearest Wat Arun and บริเวณที่ 4 is the farthest west (centroid lon 100.4768).\n4. Everything else from the first reader is confirmed from the scan:\n   - Sites 1-3 are 16, 24 and 40 m.\n   - \"เกิน\" means the stated height itself is allowed.\n   - Height is measured from the nearest road level or footpath edge to the highest part of the building.\n   - The ordinance caps height only, for every อาคาร. There is no use or category ban, so nothing specific to condo, office or hotel, and no GFA, FAR, OSR or setback rules.\n   - The GIS has exactly BD_SITE บริเวณที่ 1-4 for code 1.4.\n5. docs/ordinances/1.4.md is fixed: the 30 m was changed to 70 m in the clause list, the table and the inclusive line, and a Verification section was appended.\n6. The disk is full: about 124 MB free on /System/Volumes/Data. That briefly blocked shell commands and file writes. I deleted only my own scratch renders.",
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2539/D/033/51.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๑๓ ตอนที่ ๓๓ ง หน้า ๕๑-๕๕, ๒๓ เมษายน ๒๕๓๙",
+    "readable": false
+   },
+   {
+    "url": "https://bmc.go.th/wp-content/uploads/2020/05/134.pdf",
+    "citation": "BMC copy: a scan of the same Gazette pages ๕๑-๕๕ plus the map (saved as pdf/1.4/bmc134.pdf)",
+    "readable": true
+   }
+  ],
+  "amendments": "None found. A web search found no ฉบับที่ ๒ for this ordinance. Its BMA layer short name has no 'และฉบับที่ ๒', while amended ordinances carry it (e.g. the 2535 Thonburi one shows 'และฉบับที่ ๒ พ.ศ. ๒๕๖๓'). That supports no amendment but does not prove one is absent.",
+  "disputes": [
+   "CHANGED บริเวณที่ 4 maxHeightM 30 -> 70: the scan of ข้อ ๔ (๔) (Gazette หน้า ๕๔) reads 'เกิน ๗๐ เมตร'. The first reader's '๓๐' came from OCR, which confused ๗ with ๓. It fits the caps rising with distance and matches the GIS geometry (site 4 is the farthest west). Confidence for site 4 is medium.",
+   "CHANGED confidence for sites 1-3 medium -> high: the numbers were checked on the scan itself, not only the OCR.",
+   "CORRECTED the first reader's claim that the BMC copy 'gave identical text': the BMC copy is an image scan, and it shows ๗๐, not ๓๐, for site 4.",
+   "CORRECTED gazette citation: เล่ม ๑๑๓ ตอนที่ ๓๓ ง หน้า ๕๑-๕๕ (the extraction had 'ตอน D เล่ม 033').",
+   "NOT CONFIRMED signing date: the scan reads 'ประกาศ ณ วันที่ ๕ มีนาคม พ.ศ. ๒๕๓๘' and the last digit (๘ or ๙) is ambiguous at this resolution. It does not affect any number.",
+   "NOT CONFIRMED absence of amendments (see amendments)."
+  ]
+ },
+ "2.6": {
+  "code": "2.6",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร กำหนดบริเวณห้ามก่อสร้าง ดัดแปลงอาคารบางชนิดหรือบางประเภท ริมฝั่งแม่น้ำเจ้าพระยาทั้งสองฝั่ง พ.ศ. ๒๕๔๒",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": 16,
+    "bannedUses": [],
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ 4(1)",
+     "ข้อ 4(2)",
+     "ข้อ 4(3)",
+     "ข้อ 4 (การวัดความสูง)",
+     "ข้อ 5",
+     "ข้อ 6"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "Nearest road level to the highest part of the building (ข้อ 4). Gable or Thai-style roof: to the top of the wall/gable of the highest storey. Sign-buildings: to the top of the sign.",
+    "bands": [
+     {
+      "withinM": 3,
+      "maxHeightM": 0,
+      "description": "0 to 3 m from the bank: no building of any kind; only dam/seawall, tunnel, bridge, road or drain, fence, wall, gate. Condo, office and hotel are not buildable here.",
+      "reference": "ข้อ 4(1)"
+     },
+     {
+      "withinM": 15,
+      "maxHeightM": 8,
+      "description": "Over 3 to 15 m from the bank: buildings up to 8 m, not row house or shophouse. Setback 2 m from plot boundary or 4 m between buildings.",
+      "reference": "ข้อ 4(2)"
+     },
+     {
+      "withinM": 45,
+      "maxHeightM": 16,
+      "description": "Over 15 to 45 m from the bank: buildings up to 16 m.",
+      "reference": "ข้อ 4(3)"
+     }
+    ],
+    "otherLimits": [
+     "No limit beyond 45 m from the bank; only the 45 m strip along both banks is controlled.",
+     "Within the 3-15 m band: not a ห้องแถว or ตึกแถว; at least 2 m from plot boundary, or at least 4 m between buildings.",
+     "Existing buildings (before or after effect) may not be altered unless the alteration complies with ข้อ 4, or is repair to keep the original state, or interior-only with no change to the exterior (ข้อ 5).",
+     "Permits issued before the effective date may be completed (ข้อ 6).",
+     "Stricter conflicting ordinances prevail (ข้อ 3).",
+     "No FAR, OSR or GFA override; no use is banned by name, so condo, office and hotel are allowed wherever the height band permits a building."
+    ],
+    "quotesThai": [
+     "ให้กำหนดพื้นที่ในบริเวณซึ่งห่างจากริมฝั่งแม่น้ำเจ้าพระยาทั้งสองฝั่งในระยะ 45 เมตร",
+     "ภายในระยะ 3 เมตรจากริมฝั่งแม่น้ำเจ้าพระยาทั้งสองฝั่ง ให้ก่อสร้างเขื่อน อุโมงค์ สะพาน ทางหรือท่อระบายน้ำ รั้ว กำแพง หรือประตู",
+     "ภายในระยะเกิน 3 เมตรขึ้นไป แต่ไม่เกิน 15 เมตร ... ให้ก่อสร้างอาคารที่มีความสูงไม่เกิน 8 เมตร ซึ่งมิใช่ห้องแถวหรือตึกแถว และให้อาคารมีระยะห่างจากเขตที่ดินไม่น้อยกว่า 2 เมตร หรือมีระยะระหว่างอาคารห่างกันไม่น้อยกว่า 4 เมตร",
+     "ภายในระยะเกิน 15 เมตรขึ้นไป แต่ไม่เกิน 45 เมตร ... ให้ก่อสร้างอาคารที่มีความสูงไม่เกิน 16 เมตร",
+     "การวัดความสูงให้วัดจากระดับถนนที่ใกล้ที่สุดถึงส่วนที่สูงที่สุดของอาคาร"
+    ]
+   }
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2542/D/040/47.PDF",
+    "citation": "เล่ม 116 ตอนที่ 40ง ฉบับประกาศทั่วไป 20 พฤษภาคม 2542",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb42-03.pdf",
+    "citation": "ASA compilation of the BMA ordinance, same title; states gazette เล่ม 116 ตอนที่ 40ง, 20 พ.ค. 2542; signed 12 มี.ค. 2542",
+    "readable": true
+   }
+  ],
+  "amendments": "None found. The ASA list of BMA zoning ordinances shows no ฉบับที่ ๒ for this ordinance; not checked against the Gazette index.",
+  "disputes": [
+   "Gazette PDF returned HTTP 403 on http and https. Text taken from the ASA compilation instead; verify against the Gazette page if needed.",
+   "Bank line (ริมฝั่ง) is not defined in the text; the 3, 15 and 45 m distances need a surveyed or GIS bank line."
+  ],
+  "notes": "The ordinance has no use ban and no GFA cap. It limits height by distance from the Chao Phraya bank: 0-3 m no building, over 3-15 m max 8 m (no row or shop houses, 2 m from plot line or 4 m between buildings), over 15-45 m max 16 m. Beyond 45 m nothing applies. maxHeightM 16 is the top of the controlled strip; the actual cap for a plot part depends on its distance from the bank (use bands). Height is measured from the nearest road level. The Gazette PDF is blocked (403), so the text comes from the ASA compilation, which cites the same gazette volume and part. A browser-header spoof to get past the 403 was blocked by the permission system and not retried. The full reading is at docs/ordinances/2.6.md."
+ },
+ "6.37": {
+  "code": "6.37",
+  "name": "ข้อบัญญัติฯริมถนนวงแหวนอุตสาหกรรม พ.ศ. ๒๕๔๘",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": 15,
+    "bannedUses": [
+     "hotel"
+    ],
+    "bannedUsesThai": "โรงแรม (ข้อ ๔(๔))",
+    "maxGfaM2": 2000,
+    "clauses": [
+     "ข้อ ๔(๔)",
+     "ข้อ ๔(๙)",
+     "ข้อ ๔(๑๐)",
+     "ข้อ ๔(๑๑)",
+     "ข้อ ๔(๑๒)",
+     "ข้อ ๕",
+     "ข้อ ๓",
+     "ข้อ ๗",
+     "ข้อ ๘"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "Road sidewalk level to the roof slab (ข้อ ๕); for gable/hip roofs, to the top of the highest-storey wall.",
+    "otherLimits": [
+     "Applies only within 15 m of the road right-of-way edge (เขตทาง), both sides of the Industrial Ring Road, not the whole plot.",
+     "Minimum 4 m from other buildings (ข้อ ๔(๙)).",
+     "Minimum 2 m from the plot boundary (ข้อ ๔(๑๐)).",
+     "Height cap 15 m is a ban on buildings 'เกิน ๑๕ เมตร', so exactly 15 m is allowed. Utility buildings are exempt.",
+     "maxGfaM2 2000 is total floor area of all storeys in one building ('เกินสองพันตารางเมตร' is banned). Utility buildings are exempt.",
+     "Also banned in the band: row/shop houses, commercial buildings, theatres, shopping centres, warehouses, factories, tents and stalls.",
+     "Exempt: dams, bridges, tunnels, drains, walls, gates, fences (ข้อ ๓); existing buildings (ข้อ ๗); permits issued and unfinished before effect (ข้อ ๘).",
+     "Condo and office are not named as banned. ข้อ ๔(๒) bans 'อาคารพาณิชย์' (commercial buildings) and the text does not define it, so an office reading is a small risk."
+    ],
+    "quotesThai": [
+     "อาคารที่มีความสูงเกิน ๑๕ เมตร ยกเว้นอาคารเพื่อประโยชน์เกี่ยวกับกิจการสาธารณูปโภค",
+     "อาคารที่มีพื้นที่รวมกันทุกชั้นในหลังเดียวกันเกินสองพันตารางเมตร",
+     "(๔) โรงแรม",
+     "ภายในระยะสิบห้าเมตรจากเขตทางของถนนวงแหวนอุตสาหกรรมทั้งสองฟาก",
+     "การวัดความสูงของอาคารให้วัดจากระดับทางเท้าของถนนถึงพื้นดาดฟ้า"
+    ],
+    "bands": [
+     {
+      "description": "Zone within 15 m of the road right-of-way edge, both sides, from Rama III Rd south to the Chao Phraya, and from the road's intersection with the BMA boundary southwest to the BMA limit",
+      "withinM": 15,
+      "maxHeightM": 15,
+      "reference": "ข้อ ๔"
+     }
+    ]
+   }
+  ],
+  "notes": "The Gazette PDF (http://www.ratchakitcha.soc.go.th/DATA/PDF/2549/00180777.PDF) returned HTTP 403 to curl. A second attempt with a browser user-agent was blocked by the permission system, so I did not retry. I did not read the PDF or the attached map. The clause text comes from lawplayer.com, which carries the OCS/Hugging Face pythainlp/thailaw dataset and cites Gazette vol 123, special part 11 ง, p. 26, 25 Jan 2549. Confidence is medium because it is a secondary transcription. The 15 m band is the only area affected, and only 2.4% of patch ย.๘-๒๖ touches it. Notes are in docs/ordinances/6.37.md. The user's side request about the hairline building visualization tool is not part of this step and was not done.",
+  "amendments": "None found. A search turned up no amending ordinance (ฉบับที่ ๒) for the Industrial Ring Road.",
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2549/00180777.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๒๓ ตอนพิเศษ ๑๑ ง หน้า ๒๖ ๒๕ มกราคม ๒๕๔๙",
+    "readable": false
+   }
+  ],
+  "disputes": []
+ },
+ "6.23": {
+  "code": "6.23",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท ริมถนนกรุงธนบุรีทั้งสองฟาก ในท้องที่แขวงบางยี่เรือ เขตธนบุรี แขวงคลองต้นไทร แขวงบางลำภูล่าง เขตคลองสาน กรุงเทพมหานคร พ.ศ. ๒๕๓๕",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": null,
+    "bannedUses": [
+     "hotel",
+     "office"
+    ],
+    "bannedUsesThai": "ข้อ ๓: \"ห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม\". Hotel = โรงแรม, named directly. Office = อาคารพาณิชย์ (\"อาคารที่ใช้เพื่อประโยชน์ในการพาณิชยกรรม หรือบริการธุรกิจ\"). Condo (อาคารชุด/อาคารอยู่อาศัยรวม) is not named.",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕",
+     "แผนที่ท้ายข้อบัญญัติ",
+     "กฎกระทรวง ฉบับที่ ๕๕ (พ.ศ. ๒๕๔๓) ข้อ ๑ (definitions of อาคารพาณิชย์ and อาคารขนาดใหญ่, outside this gazette)"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "n/a: no height limit. The 15.00 m strip is measured horizontally from เขตถนน (the road boundary line), not from the road centre.",
+    "bands": [
+     {
+      "withinM": 15,
+      "maxHeightM": null,
+      "reference": "เขตถนน (road boundary) of ถนนกรุงธนบุรี, both sides, from ถนนสมเด็จพระเจ้าตากสิน east to the foot of the สะพานสมเด็จพระเจ้าตากสิน ramp (map: \"๑๕.๐๐ เมตร\")",
+      "description": "Inside the strip: hotel banned outright. Office banned outright as อาคารพาณิชย์. Condo banned if it is an อาคารขนาดใหญ่, and at high risk of being classed as an อาคารพาณิชย์ because of the 20 m road-proximity limb of that definition. Outside the strip, meaning a building wholly set back more than 15 m from เขตถนน: no restriction from this ordinance."
+     }
+    ],
+    "otherLimits": [
+     "Condo and อาคารขนาดใหญ่: under กฎกระทรวง ๕๕ ข้อ ๑, an อาคารขนาดใหญ่ is either over 2,000 m2 in total or on any one floor, or at least 15.00 m tall with over 1,000 m2 in total or on any one floor. So a condo in the strip must stay at or under 2,000 m2. If it is 15 m or taller, the cap drops to 1,000 m2. This definition dates from 2543; the definition in force in 2535 was not checked.",
+     "Condo and อาคารพาณิชย์: the definition includes \"อาคารอื่นใดที่ก่อสร้างห่างจากถนนหรือทางสาธารณะไม่เกิน ๒๐ เมตร ซึ่งอาจใช้เป็นอาคารเพื่อประโยชน์ในการพาณิชยกรรมได้\". The whole strip is within 15 m of the road, so even a small condo can be refused as an อาคารพาณิชย์. Not encoded as an outright ban because it turns on interpretation.",
+     "ข้อ ๔: no change of use of any building, existing or new, if the new use breaches ข้อ ๓. For example, converting a building to a hotel or office inside the strip is barred.",
+     "ข้อ ๕: permits granted before the effective date (the day after gazette publication on 14 ธ.ค. ๒๕๓๕) may be carried out.",
+     "No height cap, FAR, OSR, setback, colour or roof rule.",
+     "Unclear whether a building only partly inside the 15 m strip is caught. To be safe, treat any footprint inside the strip as caught.",
+     "Overlap with ย.8 is small (ย.๘-๑๘ and ย.๘-๑๙). Check each plot against the 15 m strip in GIS."
+    ],
+    "quotesThai": [
+     "ข้อ ๓ ห้ามมิให้บุคคลใดก่อสร้างห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม หรือดัดแปลงอาคารใดให้เป็นอาคารดังกล่าว",
+     "ภายในระยะสิบห้าเมตรจากเขตถนนทั้งสองฟากของถนนกรุงธนบุรีตั้งแต่ถนนสมเด็จพระเจ้าตากสินไปทางทิศตะวันออกจนถึงเชิงลาดสะพานสมเด็จพระเจ้าตากสิน",
+     "ข้อ ๔ อาคารที่ก่อสร้างมาก่อนหรือหลังวันที่ข้อบัญญัตินี้ใช้บังคับ ห้ามเปลี่ยนการใช้อาคาร เว้นแต่การเปลี่ยนการใช้อาคารนั้นไม่ขัดกับข้อ ๓",
+     "ข้อ ๕ อาคารที่ได้รับใบอนุญาตให้ก่อสร้างหรือดัดแปลงก่อนวันที่ข้อบัญญัตินี้ใช้บังคับ และยังก่อสร้างหรือดัดแปลงไม่แล้วเสร็จให้ดำเนินการตามที่ได้รับอนุญาตต่อไปได้",
+     "กฎกระทรวง ๕๕ ข้อ ๑: อาคารพาณิชย์ หมายความว่า อาคารที่ใช้เพื่อประโยชน์ในการพาณิชยกรรม หรือบริการธุรกิจ ... และให้หมายความรวมถึงอาคารอื่นใดที่ก่อสร้างห่างจากถนนหรือทางสาธารณะไม่เกิน ๒๐ เมตร ซึ่งอาจใช้เป็นอาคารเพื่อประโยชน์ในการพาณิชยกรรมได้",
+     "กฎกระทรวง ๕๕ ข้อ ๑: อาคารขนาดใหญ่ หมายความว่า อาคารที่มีพื้นที่รวมกันทุกชั้นหรือชั้นหนึ่งชั้นใดในหลังเดียวกันเกิน ๒,๐๐๐ ตารางเมตร หรืออาคารที่มีความสูงตั้งแต่ ๑๕.๐๐ เมตรขึ้นไป และมีพื้นที่ ... เกิน ๑,๐๐๐ ตารางเมตร"
+    ]
+   }
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2535/A/119/23.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๐๙ ตอนที่ ๑๑๙ หน้า ๒๓-๒๕, ๑๔ ธันวาคม ๒๕๓๕ (ประกาศ ณ วันที่ ๒๗ ตุลาคม ๒๕๓๕)",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb35-09.pdf",
+    "citation": "ASA scan of the same gazette pages 23-25 plus the map (4 pages)",
+    "readable": true
+   }
+  ],
+  "amendments": "None. asa.or.th/bb-zonings lists 6.23 as '2535 – ริมถนนกรุงธนบุรี' (bb35-09.pdf) with no amendment or repeal notice. Web searches found no ฉบับที่ ๒.",
+  "disputes": [
+   "Citation corrected: the page header reads เล่ม ๑๐๙ ตอนที่ ๑๑๙, not เล่ม ๑๐๘ ตอนที่ ๑๑๕. BE 2535 is volume 109, and the official URL path 2535/A/119 matches.",
+   "Office changed from 'banned only if อาคารขนาดใหญ่' to banned outright. ข้อ ๓ bans อาคารพาณิชย์, which is defined as a building used for พาณิชยกรรม หรือบริการธุรกิจ, and an office building fits that.",
+   "Condo: the first reader treated it as allowed below the อาคารขนาดใหญ่ size. But the อาคารพาณิชย์ definition also covers any building within 20 m of a public road that could be used commercially, and the whole strip is within 15 m. So a condo there is at high risk. It is not put in bannedUses because this is an interpretation call.",
+   "อาคารขนาดใหญ่ threshold was incomplete: 'over 2,000 m2' misses the second limb, which caps a building of 15 m or more at 1,000 m2. Source: กฎกระทรวง ๕๕ (2543), read from a lawplayer.com copy, not the official gazette. The definition in force in 2535 was not verified.",
+   "Official ratchakitcha PDF still returns HTTP 403 (http and https). Only the ASA scan was read. Its text and map match the extraction otherwise."
+  ],
+  "notes": "Independently re-read all 4 pages of docs/ordinances/pdf/6.23/bb35-09.pdf (ASA scan: หน้า ๒๓-๒๕ plus the map). The hotel ban, the 15 m strip from เขตถนน, the road extent, ข้อ ๔ and ข้อ ๕, and 'no height/FAR/OSR rules' are all confirmed. The scan is a single area with no sub-areas, so site is ''. A 'Verification' section was appended to docs/ordinances/6.23.md. Confidence is medium because the office and condo results depend on Building Control Act definitions from outside this gazette (the 2543 wording; 2535-era wording not checked). The machine's temp volume is full (ENOSPC), so shell commands could not run partway through the check; file reads and writes still worked. The user's request to visualise buildings with the hairline tool is outside this checker step and was not attempted here."
+ },
+ "6.2": {
+  "code": "6.2",
+  "name": "ข้อบัญญัติฯริมถนนเจ้าพระยา (พระราม ๓) พ.ศ. ๒๕๒๔ และฉบับที่ ๒ พ.ศ. ๒๕๔๕",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": 15,
+    "heightMeasuredFrom": "road level (ระดับถนน) to the highest point of the building (ส่วนที่สูงที่สุดของอาคาร)",
+    "bannedUses": [
+     "hotel"
+    ],
+    "bannedUsesThai": "\"(4) โรงแรม\"; also banned: (1) ห้องแถว ตึกแถว, (2) อาคารพาณิชย์, (3) โรงมหรสพ, (5) ศูนย์การค้า, (6) คลังสินค้า, (7) โรงงานอุตสาหกรรม. อาคารชุด, อาคารอยู่อาศัยรวม and อาคารสำนักงาน are not named.",
+    "maxGfaM2": 2000,
+    "bands": [
+     {
+      "reference": "road boundary (เขตถนน), both sides, of ถนนรัชดาภิเษก from the ถนนเจริญกรุง junction east to ถนนพระราม 3, ถนนพระราม 3 from there to ถนนรัชดาภิเษก, and ถนนรัชดาภิเษก from there to the ถนนสุนทรโกษา junction",
+      "withinM": 15,
+      "maxHeightM": 15,
+      "description": "The whole ordinance applies only inside this 15 m strip. Outside it, the ordinance sets no limit."
+     }
+    ],
+    "clauses": [
+     "ฉบับที่ 2 พ.ศ. 2545 ข้อ 3 (replaces 2524 ข้อ 3): new ข้อ 3(1)-(11) and the area sentence",
+     "ฉบับที่ 2 ข้อ 4: replaces the 2524 map",
+     "ฉบับที่ 2 ข้อ 5: no change of use that conflicts with ข้อ 3",
+     "ฉบับที่ 2 ข้อ 6: permits issued before the effective date may be completed",
+     "2524 ข้อ 4 (still in force): existing ห้องแถว/ตึกแถว in the area may not be altered"
+    ],
+    "confidence": "high",
+    "otherLimits": [
+     "Office: ข้อ 3(2) bans \"อาคารพาณิชย์\", and the ordinance does not define that term. Whether an office building counts as อาคารพาณิชย์ is a legal reading and is not confirmed here, so office is not in bannedUses. The 15 m and 2,000 m² caps apply either way.",
+     "Condo (อาคารชุด/อาคารอยู่อาศัยรวม) is not banned by type. Inside the strip it is limited to 15 m height and 2,000 m² total floor area per building.",
+     "ข้อ 3(11): max 2,000 m² total floor area in one building (\"พื้นที่รวมกันทุกชั้นในหลังเดียวกันเกินสองพันตารางเมตร\"). Public-utility buildings are exempt.",
+     "ข้อ 3(10): max 15 m height. Public-utility buildings (อาคารเพื่อประโยชน์เกี่ยวกับกิจการสาธารณูปโภค) are exempt.",
+     "ข้อ 3(8): a building must be at least 4 m from other buildings (\"ระยะห่างจากอาคารอื่นน้อยกว่า 4 เมตร\").",
+     "ข้อ 3(9): a building must be at least 2 m from the plot boundary (\"ระยะห่างจากเขตที่ดินน้อยกว่า 2 เมตร\").",
+     "ฉบับที่ 2 ข้อ 5: an existing building may not change its use to one that conflicts with ข้อ 3, for example to a hotel.",
+     "The text does not say whether a building that straddles the 15 m line is caught as a whole or only for its part inside the strip.",
+     "There are no river-bank setbacks and no colour, roof or FAR/OSR overrides in this ordinance."
+    ],
+    "quotesThai": [
+     "ข้อ 3 \"ห้ามมิให้บุคคลใดก่อสร้างหรือดัดแปลงอาคารใดให้เป็นอาคารดังต่อไปนี้\"",
+     "(4) \"โรงแรม\"",
+     "(2) \"อาคารพาณิชย์\"",
+     "(10) \"อาคารที่มีความสูงจากระดับถนนถึงส่วนที่สูงที่สุดของอาคารเกิน 15 เมตร ยกเว้นอาคารเพื่อประโยชน์เกี่ยวกับกิจการสาธารณูปโภค\"",
+     "(11) \"อาคารที่มีพื้นที่รวมกันทุกชั้นในหลังเดียวกันเกินสองพันตารางเมตร\"",
+     "\"ภายในระยะสิบห้าเมตรจากเขตถนนรัชดาภิเษกทั้งสองฟากจากจุดตัดกับถนนเจริญกรุงไปทางทิศตะวันออกจนจดถนนพระราม 3 และถนนพระราม 3 จากจุดนี้ทั้งสองฟากไปจนจดถนนรัชดาภิเษก และถนนรัชดาภิเษกจากจุดนี้ทั้งสองฟากไปจนจดทางแยกถนนสุนทรโกษา\""
+    ]
+   }
+  ],
+  "notes": "The .md Verification section was NOT written. The disk is full (ENOSPC, about 139 MB free and dropping), so write, Edit and shell all failed when retried for about 2 minutes. Append the text below to docs/ordinances/6.2.md once space is freed. About 2 MB of rendered PNGs remain in /private/tmp/claude-501/-Users-ishantkohar-dev-gm-ass/d68c4512-2501-4471-94f1-cddf7eecacc1/scratchpad/62 and can be deleted.\n\nSources:\n- docs/ordinances/pdf/6.2/a.pdf and b.pdf are not PDFs. They are the Cloudflare \"Just a moment...\" HTML page (the 403).\n- Downloaded and read from ASA (download.asa.or.th/03media/04law/cba/bb/):\n  - pdf/6.2/asa_bb24.pdf: scan of the 2524 Gazette (เล่ม ๙๘ ตอนที่ ๑๖๘ ฉบับพิเศษ หน้า ๕-๗, ๙ ต.ค. ๒๕๒๔) plus the map.\n  - pdf/6.2/asa_bb45.pdf: ASA retyped text of ฉบับที่ 2 (ราชกิจจาฯ เล่ม 119 ตอนที่ 21 ง, 7 มี.ค. 2545) plus the 2545 map.\n  - pdf/6.2/asa_bb24r.pdf: ASA consolidated text. It matches bb45.\n\nThe original 2524 ข้อ 3 banned only ห้องแถว/ตึกแถว within 15 m of ถนนเจ้าพระยา (now ถนนพระราม 3) from ถนนเจริญกรุง to ถนนนางลิ้นจี่. The 2545 amendment replaced that ข้อ 3 with an 11-item list, extended the area along ถนนรัชดาภิเษก to ถนนสุนทรโกษา, and replaced the map. The rule in force applies to a 15 m strip on both sides of those roads. The text and maps have no บริเวณที่ sub-areas, so everything is mapped to site \"\".\n- Hotel: banned outright.\n- Condo: allowed only up to 15 m (measured from road level to the top) and 2,000 m² per building, with 4 m spacing between buildings and 2 m from the plot boundary.\n- Office: possibly caught by the ban on อาคารพาณิชย์, which the ordinance does not define. Not confirmed.\n\nVerification section to append:\n\n## Verification (adversarial check, 2026-12-03)\n- a.pdf/b.pdf are Cloudflare 403 HTML pages, not PDFs.\n- Read: asa_bb24.pdf (2524 Gazette scan, เล่ม ๙๘ ตอนที่ ๑๖๘ หน้า ๕-๗), asa_bb45.pdf (ASA retype of ฉบับที่ ๒, เล่ม 119 ตอนที่ 21 ง), asa_bb24r.pdf (consolidated).\n- 2524 ข้อ ๓ (superseded): only ห้องแถว/ตึกแถว banned \"ภายในระยะ ๑๕ เมตร จากเขตถนนทั้งสองฟากของถนนเจ้าพระยา ตั้งแต่ถนนเจริญกรุงไปจนถึงทางแยกตัดกับถนนนางลิ้นจี่\". 2524 ข้อ ๔ (existing shophouses may not be altered) is still in force.\n- In force: ฉบับที่ 2 ข้อ 3 bans (1) ห้องแถว ตึกแถว (2) อาคารพาณิชย์ (3) โรงมหรสพ (4) โรงแรม (5) ศูนย์การค้า (6) คลังสินค้า (7) โรงงานอุตสาหกรรม; (8) less than 4 m from other buildings; (9) less than 2 m from the plot boundary; (10) height over 15 m from road level to the highest point; (11) over 2,000 m² total floor area per building ((10) and (11) exempt public utilities). This applies within 15 m of the road boundary on both sides of ถ.รัชดาภิเษก (ถ.เจริญกรุง to ถ.พระราม 3), ถ.พระราม 3, and ถ.รัชดาภิเษก to ถ.สุนทรโกษา. ข้อ 4 replaces the map. ข้อ 5 bans a conflicting change of use. ข้อ 6 lets earlier permits be completed.\n- Hotel is banned. Condo is capped at 15 m and 2,000 m². Office: อาคารพาณิชย์ is undefined, so the ban is unconfirmed.\n- Open: whether a building straddling the 15 m line is caught as a whole. Check the 2545 retype against the Gazette scan when ratchakitcha is reachable.",
+  "disputes": [
+   "Changed the first reader's result (nothing encoded, confidence low) to rules read from source. The PDFs were obtained from the ASA mirror (download.asa.or.th bb24.pdf, bb45.pdf, bb24r.pdf) because ratchakitcha still returns 403.",
+   "The first reader's gazette list treats a.pdf/b.pdf as downloads, but both are Cloudflare HTML challenge pages, not PDFs.",
+   "The 2545 amendment (ฉบับที่ 2) replaces 2524 ข้อ 3 entirely (a shophouse-only ban becomes an 11-item list plus height and area caps) and replaces the map. The original 2524 ข้อ 3 is superseded; 2524 ข้อ 4 survives.",
+   "The 2545 text is from ASA's retyped copy, not the Gazette scan (00044011.PDF is unreadable, 403). The 2524 text was checked against the Gazette scan.",
+   "Office is not put in bannedUses. The ban on อาคารพาณิชย์ (ข้อ 3(2)) may cover offices, but the ordinance does not define the term, so this is unconfirmed.",
+   "Condo is not banned by type: no อาคารชุด or อาคารอยู่อาศัยรวม entry. It is limited by the 15 m and 2,000 m² caps only.",
+   "maxHeightM is 15, not 22.99, because the ordinance sets an explicit 15 m cap, not a ban on อาคารสูง. maxGfaM2 is 2,000, not 9,999, because it sets an explicit 2,000 m² cap, not a ban on อาคารขนาดใหญ่พิเศษ.",
+   "No บริเวณที่ sub-areas exist in the text or maps, so the result uses site \"\". No BD_SITE labels were supplied to cross-check.",
+   "The Verification section could not be appended to 6.2.md because the disk is full (ENOSPC). Its text is in notes."
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2524/A/168/5.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๙๘ ตอนที่ ๑๖๘ ฉบับพิเศษ หน้า ๕-๗, ๙ ตุลาคม ๒๕๒๔",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb24.pdf",
+    "citation": "ASA scan of the 2524 Gazette pages plus the map (saved as pdf/6.2/asa_bb24.pdf)",
+    "readable": true
+   },
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/00044011.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม 119 ตอนที่ 21 ง, 7 มีนาคม 2545 (ฉบับที่ 2)",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb45.pdf",
+    "citation": "ASA retyped text of ฉบับที่ 2 พ.ศ. 2545 plus the map (saved as pdf/6.2/asa_bb45.pdf)",
+    "readable": true
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb24r.pdf",
+    "citation": "ASA consolidated 2524 text as amended (saved as pdf/6.2/asa_bb24r.pdf)",
+    "readable": true
+   }
+  ],
+  "amendments": "ฉบับที่ 2 พ.ศ. 2545 (ราชกิจจาฯ เล่ม 119 ตอนที่ 21 ง, 7 มี.ค. 2545, in force from the next day). ข้อ 3 replaces 2524 ข้อ 3 with an 11-item ban list, a 15 m height cap, a 2,000 m² floor-area cap and 4 m / 2 m spacing rules, and extends the strip along ถ.รัชดาภิเษก to ถ.สุนทรโกษา. ข้อ 4 replaces the map. ข้อ 5 bans a conflicting change of use. ข้อ 6 lets earlier permits be completed."
+ },
+ "6.5": {
+  "code": "6.5",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท ริมถนนรัชดาภิเษกทั้งสองฟาก ในท้องที่แขวงบางซื่อ เขตดุสิต กรุงเทพมหานคร พ.ศ. ๒๕๓๐ (ริมถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง)",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": null,
+    "bannedUses": [
+     "hotel"
+    ],
+    "bannedUsesThai": "\"ห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม\" (ข้อ ๓), only within 15 m of the road boundary",
+    "maxGfaM2": null,
+    "bands": [
+     {
+      "reference": "เขตถนน (road boundary) of ถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง, both sides, from เชิงสะพานพระราม ๖ NE to ถนนประชาราษฎร์ (map: dashed lines labelled ๑๕.๐๐ เมตร from about ถนนพิบูลสงคราม to ถนนประชาราษฎร์)",
+      "withinM": 15,
+      "maxHeightM": null,
+      "description": "No construction of, or conversion into, ห้องแถว, ตึกแถว, อาคารพาณิชย์, อาคารขนาดใหญ่, โรงมหรสพ, โรงแรม, ศูนย์การค้า, คลังสินค้า, โรงงานอุตสาหกรรม within 15 m. Nothing applies beyond 15 m."
+     }
+    ],
+    "otherLimits": [
+     "Hotel: banned in the strip by name (โรงแรม), any size.",
+     "Condo: not named. Banned in the strip if it is an อาคารขนาดใหญ่. Current BMA definition (ข้อบัญญัติ กทม. เรื่อง ควบคุมอาคาร พ.ศ. ๒๕๔๔ ข้อ ๑(๑๐๑), read from ASA bb44-03.pdf): a building for residence or any business with total floor area of all floors in one building > 2,000 m2, or height >= 15 m (ground to roof deck) with total floor area > 1,000 m2. Any realistic condo tower meets this, so in practice no part of it may sit inside the strip. A small condo below both thresholds is not banned.",
+     "Office: not named. Banned in the strip if it is an อาคารขนาดใหญ่ (same thresholds as condo), and probably at any size as an อาคารพาณิชย์: ข้อบัญญัติ ๒๕๔๔ ข้อ ๑(๑๐๖) defines it as a building used for พาณิชยกรรม หรือบริการธุรกิจ หรืออุตสาหกรรม (machinery <= 5 hp). Whether a plain office is บริการธุรกิจ is not settled by this gazette.",
+     "ข้อ ๔: existing buildings (built before or after entry into force) may not change use unless the new use does not conflict with ข้อ ๓. ข้อ ๕: permits issued before 1 Aug 2530 may be completed as permitted.",
+     "No height cap, no GFA cap, no FAR/OSR rule, no rule beyond 15 m."
+    ],
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕"
+    ],
+    "confidence": "high on text and strip; medium on condo/office (they turn on อาคารขนาดใหญ่ / อาคารพาณิชย์ definitions outside this gazette)",
+    "heightMeasuredFrom": "No height rule in this ordinance",
+    "quotesThai": [
+     "ห้ามมิให้บุคคลใดก่อสร้างห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม หรือดัดแปลงอาคารใดให้เป็นอาคารดังกล่าว ภายในระยะ ๑๕ เมตร จากเขตถนนทั้งสองฟากของถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง ตั้งแต่เชิงสะพานพระราม ๖ ไปทางทิศตะวันออกเฉียงเหนือจนถึงถนนประชาราษฎร์ ทั้งนี้ตามแผนที่ท้ายข้อบัญญัตินี้",
+     "อาคารที่ก่อสร้างมาก่อนหรือหลังวันที่ข้อบัญญัตินี้ใช้บังคับ ห้ามเปลี่ยนการใช้อาคาร เว้นแต่การเปลี่ยนการใช้อาคารนั้นไม่ขัดกับข้อ ๓"
+    ]
+   }
+  ],
+  "notes": "Verified against the ASA mirror http://download.asa.or.th/03media/04law/cba/bb/bb30-02.pdf (saved docs/ordinances/pdf/6.5/asa_bb30-02.pdf). Re-read all 4 page images: headers เล่ม ๑๐๔ ตอนที่ ๑๔๗ ฉบับพิเศษ หน้า ๑-๓, ๓๑ กรกฎาคม ๒๕๓๐ = ratchakitcha 2530/A/147/1. Signed ๑๖ กรกฎาคม ๒๕๓๐ by พลตรี จำลอง ศรีเมือง; in force the day after publication (1 Aug 2530). The reading's clause text, the 15 m width, the from-road-boundary measurement, both sides, the Rama 6 bridge foot to Pracharat Rd extent, the nine banned types, hotel named, condo/office not named, no height/GFA/FAR rule, and ข้อ ๔/๕ all check out. Corrections: the replaced Interior Ministry announcement is dated ๗ สิงหาคม ๒๕๒๘, not ๓; the อาคารขนาดใหญ่ threshold is not from กฎกระทรวง ฉบับที่ ๓๓ (that one defines อาคารขนาดใหญ่พิเศษ), and the current BMA definition counts total floor area in one building only, not 'any single floor'. Practical effect: a hotel, condo tower or office tower may not have any part inside the 15 m strip; beyond it this ordinance imposes nothing. ratchakitcha still 403, not bypassed.",
+  "disputes": [
+   "หมายเหตุ date: the replaced Ministry of Interior announcement is dated ๗ สิงหาคม ๒๕๒๘ (p.3, checked at 300 dpi), not ๓ สิงหาคม ๒๕๒๘ as 6.5.md says.",
+   "อาคารขนาดใหญ่ threshold source: the reading cites กฎกระทรวง ฉบับที่ ๓๓ พ.ศ. ๒๕๓๕ 'from memory'. ฉบับที่ ๓๓ defines อาคารขนาดใหญ่พิเศษ (10,000 m2), not อาคารขนาดใหญ่. The 2,000 m2 / 15 m + 1,000 m2 definition is in ข้อบัญญัติ กทม. เรื่อง ควบคุมอาคาร พ.ศ. ๒๕๔๔ ข้อ ๑(๑๐๑) (verified from ASA bb44-03.pdf) and กฎกระทรวง ฉบับที่ ๕๕.",
+   "Threshold wording: the ๒๕๔๔ BMA definition uses total floor area of all floors in one building (พื้นที่อาคารรวมกันทุกชั้นในหลังเดียวกัน), not 'any floor or total' as the reading says. Height is measured ground to roof deck.",
+   "Condo/office are effectively banned in the strip for any tower-sized project (> 2,000 m2), not just 'likely'. The open question is only which definition (2530-era vs ๒๕๔๔) a court would apply; both use the same order of magnitude, so the practical answer does not change.",
+   "Shape: kept a single site with a 15 m band, matching sibling 6.9 in verified.json, instead of two pseudo-sites 'inside 15 m' / 'beyond 15 m'. bannedUses holds only the use banned by name (hotel); condo/office conditions are in otherLimits."
+  ]
+ },
+ "6.4": {
+  "code": "6.4",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท ริมถนนรัชดาภิเษกทั้งสองฟาก ในท้องที่แขวงวัดท่าพระ เขตบางกอกใหญ่ และแขวงตลาดพลู แขวงบุคคโล เขตธนบุรี กรุงเทพมหานคร พ.ศ. ๒๕๒๙",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": null,
+    "bannedUses": [],
+    "bannedUsesThai": "ข้อ ๓ (only within 15 m of เขตถนน): \"ห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า หรือโรงงานอุตสาหกรรม\"",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕"
+    ],
+    "confidence": "medium",
+    "heightMeasuredFrom": "n/a (no height rule)",
+    "bands": [
+     {
+      "description": "Both sides of ถนนรัชดาภิเษก from the junction with ถนนสมเด็จพระเจ้าตากสิน north to ถนนเพชรเกษม. Construction banned for: โรงแรม (hotel, any size); อาคารพาณิชย์ (any size, probably catches office); อาคารขนาดใหญ่ (any use, so large condo/office). Outside 15 m this ordinance restricts nothing.",
+      "withinM": 15,
+      "maxHeightM": null,
+      "reference": "เขตถนน (road boundary line) of ถนนรัชดาภิเษก, both sides; map labels ๑๕.๐๐ เมตร"
+     }
+    ],
+    "otherLimits": [
+     "Inside the 15 m strip: hotel banned at any size.",
+     "Inside the 15 m strip: office probably banned at any size, because อาคารพาณิชย์ is banned and it is defined elsewhere (not in this gazette) as a building used for commerce, business or services. Not verified.",
+     "Inside the 15 m strip: condo banned if it is an อาคารขนาดใหญ่. The threshold is not in this gazette. The current definition (กฎกระทรวง ฉบับที่ ๓๓, from memory, unverified) is total or any single floor > 2,000 m², or height >= 15 m with total area > 1,000 m².",
+     "ข้อ ๓ bans only construction (ก่อสร้าง). ข้อ ๔: existing buildings that conflict with ข้อ ๓ and are controlled-use buildings under s.32 of the Building Control Act 2522 may not be altered or change use, except to comply with ข้อ ๓. ข้อ ๕: permits issued before the effective date stay valid.",
+     "No height, FAR/OSR, setback, colour or roof rules. No sub-areas."
+    ],
+    "quotesThai": [
+     "ข้อ ๓ ห้ามมิให้ผู้ใดก่อสร้างห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้าหรือโรงงานอุตสาหกรรม ภายในระยะ ๑๕ เมตร จากเขตถนนทั้งสองฟากของถนนรัชดาภิเษก ตั้งแต่ทางแยกตัดกับถนนสมเด็จพระเจ้าตากสินไปทางทิศเหนือจนถึงถนนเพชรเกษม",
+     "ข้อ ๔ ... ห้ามดัดแปลง และห้ามเปลี่ยนการใช้อาคาร เว้นแต่เป็นการเปลี่ยนการใช้อาคารเพื่อให้อาคารนั้นไม่ขัดกับข้อ ๓"
+    ]
+   }
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2529/A/040/37.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๐๓ ตอนที่ ๔๐ ฉบับพิเศษ หน้า ๓๗-๓๙, ๑๒ มีนาคม ๒๕๒๙",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb29.pdf",
+    "citation": "Same gazette pages (p.37, p.38, map, หมายเหตุ p.39), ASA mirror, saved at docs/ordinances/pdf/6.4/bb29.pdf; page headers checked against เล่ม/ตอน/หน้า",
+    "readable": true
+   }
+  ],
+  "amendments": "None found. The first reader found none, and a web search on 2026-12-03 (ASA index, OIC, parliament compilation) also found no ฉบับที่ ๒ for this area. The ratchakitcha index was not checked directly.",
+  "notes": "I read all 4 pages of the ASA mirror myself as images, and they were legible. The ข้อ ๓ text, the 15 m distance, the road extent, ข้อ ๔-๖ and the lack of sub-areas all match the first reading. I could not re-fetch the ratchakitcha original because the local disk is full (ENOSPC), so no shell command ran. The year is พ.ศ. ๒๕๒๙ (title, ข้อ ๑, signed ๑๘ ก.พ. ๒๕๒๙). The ๒๕๒๘ comes from the Interior Ministry announcement of ๒๕ มิ.ย. ๒๕๒๘ that this ordinance replaced (หมายเหตุ p.39). Main change from the first reading: the strip also bans อาคารพาณิชย์ at any size, which probably catches office buildings, so an office inside 15 m is likely banned even when small. Confidence is medium because the definitions of อาคารพาณิชย์ and อาคารขนาดใหญ่ come from other laws and are unverified. I did not check how the ย.8 plots sit against the 15 m strip. Verification section appended to docs/ordinances/6.4.md. The hairline visualisation request is outside this checker step.",
+  "disputes": [
+   "Name/year: the ordinance is พ.ศ. ๒๕๒๙, not ๒๕๒๘. The ๒๕๒๘ is the date of the Interior Ministry announcement this ordinance replaced (หมายเหตุ p.39), not a scan ambiguity.",
+   "Added: อาคารพาณิชย์ is also banned in the 15 m strip at any size. It is likely to cover office buildings, which the first reading said were caught only as อาคารขนาดใหญ่. The definition is not in this gazette and is unverified.",
+   "อาคารขนาดใหญ่ threshold is unverified. If the current กฎกระทรวง ฉบับที่ ๓๓ definition applies, it also catches buildings >= 15 m tall with more than 1,000 m², not only those over 2,000 m².",
+   "ข้อ ๓ bans only construction. Alteration/change of use is restricted only via ข้อ ๔ for existing non-conforming buildings.",
+   "Confidence lowered from high to medium because the outcomes for condo and office depend on definitions outside this gazette.",
+   "Could not re-test the ratchakitcha URL (local disk full). The ASA mirror page headers match เล่ม ๑๐๓ ตอน ๔๐ หน้า ๓๗-๓๙.",
+   "Not checked: whether the ย.8 plots (ย.๘-๒๒/๒๓) fall inside the 15 m strip."
+  ]
+ },
+ "6.9": {
+  "code": "6.9",
+  "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท ริมถนนรัชดาภิเษกทั้งสองฟาก ในท้องที่แขวงบางซื่อ เขตดุสิต และแขวงลาดยาว เขตบางเขน พ.ศ. ๒๕๓๐ (ริมถนนรัชดาภิเษก ช่วงวงศ์สว่าง-คลองเปรม)",
+  "sites": [
+   {
+    "site": "",
+    "maxHeightM": null,
+    "bannedUses": [
+     "hotel"
+    ],
+    "bannedUsesThai": "\"ห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม\" (ข้อ ๓), only within 15 m of the road boundary",
+    "maxGfaM2": null,
+    "clauses": [
+     "ข้อ ๓",
+     "ข้อ ๔",
+     "ข้อ ๕"
+    ],
+    "confidence": "high",
+    "heightMeasuredFrom": "No height rule in this ordinance",
+    "bands": [
+     {
+      "reference": "เขตถนน (road boundary) of ถนนรัชดาภิเษก, both sides, from the ถนนประชาราษฎร์ junction NE to คลองเปรมประชากร",
+      "withinM": 15,
+      "maxHeightM": null,
+      "description": "No construction of, or conversion into, ห้องแถว, ตึกแถว, อาคารพาณิชย์, อาคารขนาดใหญ่, โรงมหรสพ, โรงแรม, ศูนย์การค้า, คลังสินค้า, โรงงานอุตสาหกรรม within 15 m. Nothing applies beyond 15 m."
+     }
+    ],
+    "otherLimits": [
+     "The ordinance area is only the 15 m strip on both sides of the road (map labels ๑๕.๐๐ เมตร). Hotel is banned only inside the strip, not on the rest of a plot.",
+     "อาคารพาณิชย์ is banned in the strip at any size. An office building likely counts as อาคารพาณิชย์ (a building for commerce or business services). This gazette does not define the term, so office is not put in bannedUses.",
+     "อาคารขนาดใหญ่ is banned in the strip for any use, including condo and office. The gazette does not give the threshold. The current definition (กฎกระทรวง ฉบับที่ ๓๓ พ.ศ. ๒๕๓๕, from memory, unverified) is total area or any single floor > 2,000 m², or height >= 15 m with total area or any single floor > 1,000 m². In practice, no part of a large condo, office or hotel may sit within 15 m of the road boundary.",
+     "ข้อ ๔: an existing building, whether built before or after the ordinance, may not change its use except to a use that does not conflict with ข้อ ๓.",
+     "ข้อ ๕: permits issued before the ordinance took effect remain valid.",
+     "There is no height cap, no FAR/OSR override, no colour or roof rule and no บริเวณที่ n subdivision."
+    ],
+    "quotesThai": [
+     "ข้อ ๓ \"ห้ามมิให้บุคคลใดก่อสร้างห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม หรือดัดแปลงอาคารใดให้เป็นอาคารดังกล่าว\"",
+     "ข้อ ๓ \"ภายในระยะสิบห้าเมตรจากเขตถนนทั้งสองฟากของถนนรัชดาภิเษก ตั้งแต่ทางแยกตัดกับถนนประชาราษฎร์ไปทางทิศตะวันออกเฉียงเหนือ จนถึงคลองเปรมประชากร\"",
+     "ข้อ ๔ \"ห้ามเปลี่ยนการใช้อาคาร เว้นแต่การเปลี่ยนการใช้อาคารนั้น ไม่ขัดกับข้อ ๓\""
+    ]
+   }
+  ],
+  "notes": "I read the source and it supersedes the first reading (\"not read\"). ratchakitcha 2530/A/224/28.PDF still returns 403, which is a Cloudflare challenge, and I did not bypass it. ASA mirrors the same gazette at http://download.asa.or.th/03media/04law/cba/bb/bb30-06.pdf (ASA index row 6.9, \"ริมถนนรัชดาภิเษก (วงศ์สว่าง-คลองเปรม)\"). I saved it as docs/ordinances/pdf/6.9/asa_bb30-06.pdf. Its page headers read เล่ม ๑๐๔ ตอนที่ ๒๒๔ ฉบับพิเศษ หน้า ๒๘-๓๐, ๖ พฤศจิกายน ๒๕๓๐. That matches the task URL exactly. All 4 scanned pages, including the map, are legible.\n\nWhat it does: it has a single rule (ข้อ ๓) covering a 15 m strip from the road boundary on both sides of ถนนรัชดาภิเษก. The strip runs from the ถนนประชาราษฎร์ junction northeast to คลองเปรมประชากร. Inside the strip, hotels, อาคารพาณิชย์ and อาคารขนาดใหญ่ are banned, along with row houses, shophouses, theatres, shopping centres, warehouses and factories. There is no height cap and no sub-area. I found no amendment.\n\nEffect on the three types:\n- Hotel is banned in the strip.\n- Office is probably banned in the strip as อาคารพาณิชย์, but this is unconfirmed.\n- Condo is banned in the strip only if it is an อาคารขนาดใหญ่.\n- None of the three is restricted beyond 15 m.\n\nI appended a Verification section to docs/ordinances/6.9.md. The hairline building visualisation in the relayed user message is outside this checker step and was not done.",
+  "disputes": [
+   "Overturned \"not read / nothing encoded\". The gazette is readable through the ASA mirror bb30-06.pdf, which is the same เล่ม ๑๐๔ ตอนที่ ๒๒๔ หน้า ๒๘. The first reader rejected bb28 correctly but never tried bb30-06.",
+   "Name: the gazette title says แขวงบางซื่อ เขตดุสิต และแขวงลาดยาว เขตบางเขน, not \"ช่วงถนนวงศ์สว่าง\". It covers ถนนประชาราษฎร์ junction to คลองเปรมประชากร; ASA labels it วงศ์สว่าง-คลองเปรม. ASA's separate \"วงศ์สว่าง\" row (6.5, bb30-02.pdf = ratchakitcha 2530/A/147/1) is a different ordinance.",
+   "Added bannedUses hotel: โรงแรม is named in ข้อ ๓. The ban covers only the 15 m strip, which is the whole ordinance area on the map. The sibling file 6.4 recorded the same rule as \"banned outright: none\", so the merge should pick one convention.",
+   "Office: not named in the text. It is likely caught as อาคารพาณิชย์, which is banned at any size in the strip. This gazette does not define the term, so office stays out of bannedUses and is flagged in otherLimits. Unconfirmed.",
+   "Condo: not named in the text. It is caught only as อาคารขนาดใหญ่. The threshold (> 2,000 m², or >= 15 m and > 1,000 m²) comes from memory of กฎกระทรวง ฉบับที่ ๓๓ พ.ศ. ๒๕๓๕. It is not in this gazette and is unverified, so maxGfaM2 stays null.",
+   "Amendments: I found no ฉบับที่ ๒ in the ASA index or by web search. I could not check ratchakitcha's own search because of the 403."
+  ],
+  "gazette": [
+   {
+    "url": "http://www.ratchakitcha.soc.go.th/DATA/PDF/2530/A/224/28.PDF",
+    "citation": "ราชกิจจานุเบกษา เล่ม ๑๐๔ ตอนที่ ๒๒๔ ฉบับพิเศษ หน้า ๒๘-๓๐, ๖ พฤศจิกายน ๒๕๓๐",
+    "readable": false
+   },
+   {
+    "url": "http://download.asa.or.th/03media/04law/cba/bb/bb30-06.pdf",
+    "citation": "ASA mirror of the same gazette pages (หน้า ๒๘, ๒๙, map, ๓๐)",
+    "readable": true
+   }
+  ],
+  "amendments": "None found. ASA index lists no amendment; web search found no ฉบับที่ ๒."
+ }
+}

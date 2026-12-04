@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bangkok plot envelope - ย.8</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
+    <link rel="preconnect" href="https://tiles.overturemaps.org" crossorigin />
+    <link rel="preload" href="https://tiles.openfreemap.org/styles/liberty" as="fetch" crossorigin />
+    <link rel="preload" href="/data/y8-zones-2556.geojson" as="fetch" crossorigin />
+    <link rel="preload" href="/data/y8-ordinances.geojson" as="fetch" crossorigin />
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="onmap-root"></div>
+    <div id="line-view" hidden></div>
+    <div id="top">
+      <div id="top-row" class="glass">
+        <div id="camera" role="toolbar" aria-label="Camera"></div>
+        <div id="line-toggle" class="pair" role="group" aria-label="View"></div>
+      </div>
+      <div id="steps"></div>
+    </div>
+    <aside id="inputs" class="side glass" data-open="true" aria-label="Plot inputs">
+      <header class="side-head">
+        <h2>Inputs</h2>
+        <button type="button" id="inputs-collapse" class="collapse" aria-label="Collapse inputs" aria-controls="inputs">«</button>
+      </header>
+      <div id="inputs-body" class="side-scroll"></div>
+    </aside>
+    <button type="button" id="inputs-tab" class="side-tab glass" aria-controls="inputs" aria-expanded="false" hidden>Inputs »</button>
+    <aside id="results" class="side glass" data-open="false" aria-label="What you can build">
+      <header class="side-head">
+        <h2>Results</h2>
+        <div class="side-actions">
+          <button type="button" id="print">Print / PDF</button>
+          <button type="button" id="results-collapse" class="collapse" aria-label="Collapse results" aria-controls="results">»</button>
+        </div>
+      </header>
+      <div class="side-scroll">
+        <div id="types" role="group" aria-label="Building type"></div>
+        <div id="hero" aria-live="polite"></div>
+        <div id="sheet-tools"></div>
+        <div id="sheet-panel"></div>
+      </div>
+    </aside>
+    <div id="answer" hidden>
+      <div id="bar" class="glass">
+        <div id="bar-types" role="group" aria-label="Building type"></div>
+        <div id="bar-shape"></div>
+        <div id="bar-main" aria-live="polite"></div>
+        <button type="button" id="bar-open" class="bar-open" aria-controls="results" hidden></button>
+      </div>
+    </div>
+    <nav id="nav" class="glass" aria-label="Panels">
+      <button type="button" data-nav="inputs" aria-pressed="false">Inputs</button>
+      <button type="button" data-nav="results" aria-pressed="false">Results</button>
+    </nav>
+    <aside id="legend" aria-label="Map legend"></aside>
+    <p id="rotate-hint">Ctrl+drag or two-finger drag to rotate</p>
+    <div id="print-report"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

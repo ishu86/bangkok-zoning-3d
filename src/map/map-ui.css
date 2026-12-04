@@ -1,0 +1,139 @@
+#map-tip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  padding: var(--s2) var(--s3);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  box-shadow: var(--shadow-lg);
+  font-size: 13px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+#map-tip[hidden] {
+  display: none;
+}
+
+#map-tip[data-variant='coach'] {
+  width: 280px;
+}
+
+#map-tip .tip-title {
+  font-weight: 600;
+  min-height: 2.8em;
+}
+
+#map-tip .tip-rows {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px var(--s3);
+  margin: 0;
+}
+
+#map-tip .tip-rows dt {
+  color: #d5d9e2;
+}
+
+#map-tip .tip-rows dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+}
+
+#map-tip .tip-hint {
+  color: #d5d9e2;
+  font-size: 12px;
+}
+
+.edge-length {
+  padding: 0 var(--s2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ink-2);
+  font-size: 11px;
+  font-weight: 500;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.edge-hover .maplibregl-canvas {
+  cursor: pointer !important;
+}
+
+.road-popup .maplibregl-popup-content {
+  padding: var(--s3);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  color: var(--ink);
+  font-family: var(--font);
+}
+
+.road-question {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.road-question-title {
+  font-size: 14px;
+}
+
+.road-question-actions {
+  display: flex;
+  gap: var(--s2);
+}
+
+.road-question-actions button {
+  min-height: 32px;
+  padding: 0 var(--s3);
+  border: 1px solid var(--control-edge);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.road-question-actions button:hover {
+  background: var(--tint);
+}
+
+.road-question-actions .road-yes {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.road-question-actions .road-yes:hover {
+  background: var(--accent-ink);
+}
+
+.map-prompt {
+  position: fixed;
+  top: 84px;
+  left: 50%;
+  z-index: 5;
+  transform: translateX(-50%);
+  padding: var(--s2) var(--s4);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  box-shadow: var(--shadow-lg);
+  font-size: 13px;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.map-prompt[hidden] {
+  display: none;
+}

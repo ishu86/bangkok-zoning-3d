@@ -1,0 +1,49 @@
+{
+ "code": "6.5",
+ "name": "ข้อบัญญัติกรุงเทพมหานคร เรื่อง กำหนดบริเวณห้ามก่อสร้าง ดัดแปลง ใช้หรือเปลี่ยนการใช้อาคารบางชนิดหรือบางประเภท ริมถนนรัชดาภิเษกทั้งสองฟาก ในท้องที่แขวงบางซื่อ เขตดุสิต กรุงเทพมหานคร พ.ศ. ๒๕๓๐ (ริมถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง)",
+ "sites": [
+  {
+   "site": "",
+   "maxHeightM": null,
+   "bannedUses": [
+    "hotel"
+   ],
+   "bannedUsesThai": "\"ห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม\" (ข้อ ๓), only within 15 m of the road boundary",
+   "maxGfaM2": null,
+   "bands": [
+    {
+     "reference": "เขตถนน (road boundary) of ถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง, both sides, from เชิงสะพานพระราม ๖ NE to ถนนประชาราษฎร์ (map: dashed lines labelled ๑๕.๐๐ เมตร from about ถนนพิบูลสงคราม to ถนนประชาราษฎร์)",
+     "withinM": 15,
+     "maxHeightM": null,
+     "description": "No construction of, or conversion into, ห้องแถว, ตึกแถว, อาคารพาณิชย์, อาคารขนาดใหญ่, โรงมหรสพ, โรงแรม, ศูนย์การค้า, คลังสินค้า, โรงงานอุตสาหกรรม within 15 m. Nothing applies beyond 15 m."
+    }
+   ],
+   "otherLimits": [
+    "Hotel: banned in the strip by name (โรงแรม), any size.",
+    "Condo: not named. Banned in the strip if it is an อาคารขนาดใหญ่. Current BMA definition (ข้อบัญญัติ กทม. เรื่อง ควบคุมอาคาร พ.ศ. ๒๕๔๔ ข้อ ๑(๑๐๑), read from ASA bb44-03.pdf): a building for residence or any business with total floor area of all floors in one building > 2,000 m2, or height >= 15 m (ground to roof deck) with total floor area > 1,000 m2. Any realistic condo tower meets this, so in practice no part of it may sit inside the strip. A small condo below both thresholds is not banned.",
+    "Office: not named. Banned in the strip if it is an อาคารขนาดใหญ่ (same thresholds as condo), and probably at any size as an อาคารพาณิชย์: ข้อบัญญัติ ๒๕๔๔ ข้อ ๑(๑๐๖) defines it as a building used for พาณิชยกรรม หรือบริการธุรกิจ หรืออุตสาหกรรม (machinery <= 5 hp). Whether a plain office is บริการธุรกิจ is not settled by this gazette.",
+    "ข้อ ๔: existing buildings (built before or after entry into force) may not change use unless the new use does not conflict with ข้อ ๓. ข้อ ๕: permits issued before 1 Aug 2530 may be completed as permitted.",
+    "No height cap, no GFA cap, no FAR/OSR rule, no rule beyond 15 m."
+   ],
+   "clauses": [
+    "ข้อ ๓",
+    "ข้อ ๔",
+    "ข้อ ๕"
+   ],
+   "confidence": "high on text and strip; medium on condo/office (they turn on อาคารขนาดใหญ่ / อาคารพาณิชย์ definitions outside this gazette)",
+   "heightMeasuredFrom": "No height rule in this ordinance",
+   "quotesThai": [
+    "ห้ามมิให้บุคคลใดก่อสร้างห้องแถว ตึกแถว อาคารพาณิชย์ อาคารขนาดใหญ่ โรงมหรสพ โรงแรม ศูนย์การค้า คลังสินค้า โรงงานอุตสาหกรรม หรือดัดแปลงอาคารใดให้เป็นอาคารดังกล่าว ภายในระยะ ๑๕ เมตร จากเขตถนนทั้งสองฟากของถนนรัชดาภิเษก ช่วงถนนวงศ์สว่าง ตั้งแต่เชิงสะพานพระราม ๖ ไปทางทิศตะวันออกเฉียงเหนือจนถึงถนนประชาราษฎร์ ทั้งนี้ตามแผนที่ท้ายข้อบัญญัตินี้",
+    "อาคารที่ก่อสร้างมาก่อนหรือหลังวันที่ข้อบัญญัตินี้ใช้บังคับ ห้ามเปลี่ยนการใช้อาคาร เว้นแต่การเปลี่ยนการใช้อาคารนั้นไม่ขัดกับข้อ ๓"
+   ]
+  }
+ ],
+ "notes": "Verified against the ASA mirror http://download.asa.or.th/03media/04law/cba/bb/bb30-02.pdf (saved docs/ordinances/pdf/6.5/asa_bb30-02.pdf). Re-read all 4 page images: headers เล่ม ๑๐๔ ตอนที่ ๑๔๗ ฉบับพิเศษ หน้า ๑-๓, ๓๑ กรกฎาคม ๒๕๓๐ = ratchakitcha 2530/A/147/1. Signed ๑๖ กรกฎาคม ๒๕๓๐ by พลตรี จำลอง ศรีเมือง; in force the day after publication (1 Aug 2530). The reading's clause text, the 15 m width, the from-road-boundary measurement, both sides, the Rama 6 bridge foot to Pracharat Rd extent, the nine banned types, hotel named, condo/office not named, no height/GFA/FAR rule, and ข้อ ๔/๕ all check out. Corrections: the replaced Interior Ministry announcement is dated ๗ สิงหาคม ๒๕๒๘, not ๓; the อาคารขนาดใหญ่ threshold is not from กฎกระทรวง ฉบับที่ ๓๓ (that one defines อาคารขนาดใหญ่พิเศษ), and the current BMA definition counts total floor area in one building only, not 'any single floor'. Practical effect: a hotel, condo tower or office tower may not have any part inside the 15 m strip; beyond it this ordinance imposes nothing. ratchakitcha still 403, not bypassed.",
+ "disputes": [
+  "หมายเหตุ date: the replaced Ministry of Interior announcement is dated ๗ สิงหาคม ๒๕๒๘ (p.3, checked at 300 dpi), not ๓ สิงหาคม ๒๕๒๘ as 6.5.md says.",
+  "อาคารขนาดใหญ่ threshold source: the reading cites กฎกระทรวง ฉบับที่ ๓๓ พ.ศ. ๒๕๓๕ 'from memory'. ฉบับที่ ๓๓ defines อาคารขนาดใหญ่พิเศษ (10,000 m2), not อาคารขนาดใหญ่. The 2,000 m2 / 15 m + 1,000 m2 definition is in ข้อบัญญัติ กทม. เรื่อง ควบคุมอาคาร พ.ศ. ๒๕๔๔ ข้อ ๑(๑๐๑) (verified from ASA bb44-03.pdf) and กฎกระทรวง ฉบับที่ ๕๕.",
+  "Threshold wording: the ๒๕๔๔ BMA definition uses total floor area of all floors in one building (พื้นที่อาคารรวมกันทุกชั้นในหลังเดียวกัน), not 'any floor or total' as the reading says. Height is measured ground to roof deck.",
+  "Condo/office are effectively banned in the strip for any tower-sized project (> 2,000 m2), not just 'likely'. The open question is only which definition (2530-era vs ๒๕๔๔) a court would apply; both use the same order of magnitude, so the practical answer does not change.",
+  "Shape: kept a single site with a 15 m band, matching sibling 6.9 in verified.json, instead of two pseudo-sites 'inside 15 m' / 'beyond 15 m'. bannedUses holds only the use banned by name (hotel); condo/office conditions are in otherLimits."
+ ]
+}
